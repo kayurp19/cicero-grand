@@ -6,6 +6,7 @@ import { useSeo, SITE } from '../hooks/useSeo';
 import landingData from '../content/landing-pages.json';
 import { PAGE_SEO } from '@shared/page-seo';
 import { relatedLinks } from '@shared/related-links';
+import { StayOrRateRequest } from '../components/StayOrRateRequest';
 
 interface LandingPageProps {
   slug: keyof typeof landingData;
@@ -76,7 +77,7 @@ export default function LandingPage({ slug }: LandingPageProps) {
   return (
     <>
       <PageHero
-        eyebrow={correctedAdPage ? 'Cicero, NY · I-81 Exit 98' : `${data.venue.drive} from ${SITE.name}`}
+        eyebrow={slug === 'syracuse-hotels' ? 'Syracuse North · Cicero, NY · I-81 Exit 98' : correctedAdPage ? 'Cicero, NY · I-81 Exit 98' : `${data.venue.drive} from ${SITE.name}`}
         image={data.ogImage}
         title={
           <>
@@ -89,7 +90,14 @@ export default function LandingPage({ slug }: LandingPageProps) {
         }
         intro={data.subtitle}
         compactTitle={slug === 'syracuse-airport'}
-        actions={slug === 'syracuse-hotels' || slug === 'syracuse-airport' ? <>
+        actions={slug === 'syracuse-hotels' ? <>
+          <a href={SITE.bookingUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-full bg-white text-black px-5 h-11 text-sm font-medium" data-testid="hero-book">
+            Check dates & book <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+          </a>
+          <a href="#rate-request" className="inline-flex items-center gap-2 rounded-full border border-white/60 text-white px-5 h-11 text-sm font-medium" data-testid="hero-rate-request">
+            Request a crew or company rate
+          </a>
+        </> : slug === 'syracuse-airport' ? <>
           <a href={SITE.bookingUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-full bg-white text-black px-5 h-11 text-sm font-medium">
             Check dates <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
           </a>
@@ -105,10 +113,10 @@ export default function LandingPage({ slug }: LandingPageProps) {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
             <div className="bg-card border border-card-border rounded-2xl p-5">
               <div className="text-xs uppercase tracking-[0.16em] text-muted-foreground mb-1">
-                {correctedAdPage ? 'Location' : 'Drive time'}
+                {slug === 'syracuse-hotels' ? 'To Micron, Clay' : correctedAdPage ? 'Location' : 'Drive time'}
               </div>
               <div className="font-display text-3xl tracking-tight tabular-nums">
-                {correctedAdPage ? 'Cicero, NY' : data.venue.drive}
+                {slug === 'syracuse-hotels' ? '3.1 mi' : correctedAdPage ? 'Cicero, NY' : data.venue.drive}
               </div>
             </div>
             <div className="bg-card border border-card-border rounded-2xl p-5">
@@ -123,7 +131,7 @@ export default function LandingPage({ slug }: LandingPageProps) {
               <div className="text-xs uppercase tracking-[0.16em] text-muted-foreground mb-1">
                 Room type
               </div>
-              <div className="font-display text-3xl tracking-tight tabular-nums">All suites</div>
+              <div className="font-display text-3xl tracking-tight tabular-nums">{slug === 'syracuse-hotels' ? '65 suites' : 'All suites'}</div>
             </div>
             <div className="bg-card border border-card-border rounded-2xl p-5">
               <div className="text-xs uppercase tracking-[0.16em] text-muted-foreground mb-1">
@@ -204,6 +212,8 @@ export default function LandingPage({ slug }: LandingPageProps) {
           </div>
         </div>
       </section>
+
+      {slug === 'syracuse-hotels' && <StayOrRateRequest source="Syracuse hotels page (/hotels-syracuse-ny)" />}
 
       {/* Why stay here */}
       <section className="bg-muted/30 py-20 lg:py-28 border-t border-border">
@@ -506,6 +516,14 @@ export default function LandingPage({ slug }: LandingPageProps) {
               >
                 Book a stay <ArrowUpRight className="w-4 h-4 ml-1" />
               </a>
+              {slug === 'syracuse-hotels' && (
+                <a
+                  href="#rate-request"
+                  className="inline-flex items-center px-6 h-12 rounded-full border border-foreground/15 text-sm font-medium hover:bg-foreground hover:text-background transition-colors"
+                >
+                  Request a crew or group rate
+                </a>
+              )}
             </div>
           </Reveal>
         </div>

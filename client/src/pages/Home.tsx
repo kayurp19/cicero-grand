@@ -17,7 +17,7 @@ const tickerItems = [
   'Pet friendly',
   'Free parking',
   'Off I-81 · Exit 98',
-  '6 minutes to Micron build',
+  '7 minutes to Micron build',
   'Boat parking + shore power',
   'Near Syracuse Airport',
   '8 min to Oneida Shores',
@@ -36,7 +36,7 @@ export default function Home() {
   useSeo({
     title: 'Cicero Grand · All-Suite Hotel · Boat Parking + Free Breakfast · Cicero NY',
     description:
-      'All-suite hotel off I-81 Exit 98. Free boat trailer parking with shore power, indoor pool, free hot breakfast, pet friendly. 6 min to Micron, 8 min to Oneida Shores. Book direct — (315) 752-0150.',
+      'All-suite hotel off I-81 Exit 98. Free boat trailer parking with shore power, indoor pool, free hot breakfast, pet friendly. 7 min to Micron, 8 min to Oneida Shores. Book direct — (315) 752-0150.',
     canonicalPath: '/',
     ogImage: '/photos/exterior-entrance.jpg',
     jsonLd: [
@@ -46,7 +46,7 @@ export default function Home() {
         '@id': `${SITE.url}/#hotel`,
         name: SITE.name,
         description:
-          'All-suite hotel near Syracuse, NY — 6 min from Micron, 8 min from Oneida Shores boat launch. Free boat trailer parking with 30+ shore-power outlets. Indoor pool, free hot breakfast, pet friendly.',
+          'All-suite hotel near Syracuse, NY — 7 min from Micron, 8 min from Oneida Shores boat launch. Free boat trailer parking with 30+ shore-power outlets. Indoor pool, free hot breakfast, pet friendly.',
         url: SITE.url,
         telephone: SITE.phone,
         email: SITE.email,
@@ -225,7 +225,7 @@ export default function Home() {
             <div className="grid grid-cols-12 gap-6 mt-16">
               <div className="col-span-12 md:col-span-3" />
               <p className="col-span-12 md:col-span-6 text-lg leading-relaxed text-muted-foreground">
-                Off I-81 at Exit 98, the Cicero Grand sits between everything you came for — just 7 minutes from the Micron megafab in Clay, plus Syracuse, the airport, the Finger Lakes, and Oneida Lake. Every room is a suite. Breakfast is hot. Parking is free. The pool is open year-round.
+                Off I-81 at Exit 98, the Cicero Grand is <Link href="/hotels-syracuse-ny" className="underline underline-offset-4 text-foreground hover:text-primary" data-testid="link-home-syracuse-hotels">an all-suite hotel in Syracuse North</Link>, about 7 minutes from the Micron site in Clay and close to Syracuse, the airport, the Finger Lakes, and Oneida Lake. Every room is a suite. Breakfast is hot. Parking is free. The pool is open year-round.
               </p>
               <Link
                 href="/rooms"
@@ -380,7 +380,7 @@ export default function Home() {
                 Central NY's <em className="italic font-light">middle</em> of everywhere.
               </h2>
               <p className="text-lg text-muted-foreground leading-relaxed mb-8 max-w-md">
-                Off I-81 at Exit 98. Seven minutes to Micron's growing chip campus. Ten to the airport. Twelve to downtown Syracuse. Five to Oneida Lake.
+                Off I-81 at Exit 98. About seven minutes to Micron's site in Clay. About eight to the airport. About thirteen to downtown Syracuse. Five to Oneida Lake.
               </p>
               <Link
                 href="/area"
@@ -405,9 +405,9 @@ export default function Home() {
               <div className="grid grid-cols-2 gap-3">
                 {[
                   { label: 'Micron Campus', distance: '7 min' },
-                  { label: 'Syracuse Airport', distance: '10 min' },
-                  { label: 'Downtown Syracuse', distance: '12 min' },
-                  { label: 'Destiny USA', distance: '12 min' },
+                  { label: 'Syracuse Airport', distance: '8 min' },
+                  { label: 'Downtown Syracuse', distance: '13 min' },
+                  { label: 'Destiny USA', distance: '11 min' },
                   { label: 'NYS Fairgrounds', distance: '13 min' },
                   { label: 'Syracuse University', distance: '16 min' },
                   { label: 'Turning Stone', distance: '25 min' },
@@ -558,8 +558,8 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
             {[
               { href: '/event-center/weddings', title: 'Wedding Venues in Syracuse, NY', desc: 'Rated 5.0/5.0 on WeddingWire. Bring your own caterer, on-site suites for guests, and a Getting Ready Room.' },
-              { href: '/event-center/corporate-meetings', title: 'Corporate Meeting Rooms Syracuse', desc: 'Half-day, full-day, and multi-day meetings 6 min from Micron. Free A/V, Wi-Fi, and parking.' },
-              { href: '/hotels-syracuse-ny', title: 'Hotels in Syracuse, NY', desc: 'All-suite hotel 10 min from downtown Syracuse. Free breakfast, indoor pool, and free parking for cars, trucks, and RVs.' },
+              { href: '/event-center/corporate-meetings', title: 'Corporate Meeting Rooms Syracuse', desc: 'Half-day, full-day, and multi-day meetings 7 min from Micron. Free A/V, Wi-Fi, and parking.' },
+              { href: '/hotels-syracuse-ny', title: 'Hotels in Syracuse, NY', desc: 'All-suite hotel in Syracuse North, about 7 min from Micron. Book a suite, or request a crew, long-stay or group rate.' },
               { href: '/hotels-near-destiny-usa', title: 'Hotels Near Destiny USA', desc: '15 minutes from Destiny USA — shopping, dining, and go-karts — with free breakfast and free parking.' },
               { href: '/micron-crew-long-stay', title: 'Micron Crew Long-Stay', desc: 'Weekly and monthly rates for Micron contractors. 7 minutes to the Clay megafab, boat/truck parking, laundry on site.' },
               { href: '/event-center', title: 'Banquet Hall & Event Center', desc: 'Weddings, showers, milestones, sports teams, celebrations of life. Up to 200 seated (350 standing cocktail) with in-house or outside catering.' },

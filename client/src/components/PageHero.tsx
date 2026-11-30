@@ -22,7 +22,7 @@ export function PageHero({ eyebrow, title, intro, image, align = 'left', seoH1, 
   const alignCls = align === 'center' ? 'text-center mx-auto' : '';
   return (
     <section className="relative pt-[72px] bg-foreground text-background">
-      <div className="relative h-[68svh] min-h-[480px] overflow-hidden">
+      <div className="relative flex flex-col min-h-[max(68svh,480px)] overflow-hidden">
         <ResponsiveImage
           src={image}
           alt=""
@@ -30,7 +30,7 @@ export function PageHero({ eyebrow, title, intro, image, align = 'left', seoH1, 
           fetchPriority="high"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-black/55 via-black/25 to-black/75" />
-        <div className="relative z-10 h-full max-w-[1400px] mx-auto px-5 lg:px-10 flex flex-col justify-end pb-16 lg:pb-24">
+        <div className="relative z-10 flex-1 w-full max-w-[1400px] mx-auto px-5 lg:px-10 flex flex-col justify-end pt-20 pb-16 lg:pb-24">
           <div className={`max-w-4xl ${alignCls}`}>
             <span className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] opacity-90 mb-5">
               <span className="w-8 h-px bg-white/70" /> {eyebrow}

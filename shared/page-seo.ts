@@ -74,8 +74,8 @@ export const PAGE_SEO: Record<string, { title: string; description: string }> = 
     description: "See real photos of Cicero Grand's ballroom, suites, lobby, indoor pool and breakfast spaces in Cicero, NY. Explore the gallery and plan your visit.",
   },
   "/hotels-syracuse-ny": {
-    title: "All-Suite Hotel Near Syracuse, NY | Cicero Grand - Syracuse North",
-    description: "Compare king and two-queen suites in Cicero, north of Syracuse off I-81. Free hot breakfast, an indoor pool and parking during your stay. Check your dates.",
+    title: "All-Suite Hotel Near Syracuse & Micron | Cicero Grand - Syracuse North",
+    description: "All-suite hotel in Cicero, Syracuse North, about 3 miles from Micron in Clay. Free breakfast and parking. Book a suite or request a crew, long-stay or group rate.",
   },
   "/hotel-syracuse-ny": {
     title: "Syracuse Visitor Guide from Cicero | Cicero Grand - Syracuse North",

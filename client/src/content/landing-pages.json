@@ -860,64 +860,80 @@
   },
   "syracuse-hotels": {
     "path": "/hotels-syracuse-ny",
-    "title": "All-Suite Hotel Near Syracuse, NY | Cicero Grand - Syracuse North",
-    "description": "Compare king and two-queen suites in Cicero, north of Syracuse off I-81. Free hot breakfast, an indoor pool and parking during your stay. Check your dates.",
-    "h1": "All-suite hotel near Syracuse",
-    "subtitle": "Choose a king or two-queen suite in Cicero, north of Syracuse off I-81. Every stay includes hot breakfast, Wi-Fi and parking.",
+    "title": "All-Suite Hotel Near Syracuse & Micron | Cicero Grand - Syracuse North",
+    "description": "All-suite hotel in Cicero, Syracuse North, about 3 miles from Micron in Clay. Free breakfast and parking. Book a suite or request a crew, long-stay or group rate.",
+    "h1": "All-suite hotel in Syracuse North, near Micron",
+    "subtitle": "65 suites in Cicero, about 3 miles from the Micron site in Clay. Book a suite for yourself, or request a rate for a project crew, a longer stay or a group room block.",
     "venue": {
-      "name": "Syracuse, NY",
+      "name": "Syracuse North",
       "address": "5875 Carmenica Drive, Cicero, NY 13039",
-      "drive": "10–18 minutes",
-      "miles": "I-81 Exit 98"
+      "drive": "About 7 minutes to Micron",
+      "miles": "3.1 mi to Micron"
     },
     "ogImage": "/photos/king-suite.jpg",
     "highlights": [
-      "All-suite hotel in Cicero, NY",
-      "Microwave and mini-fridge in every suite",
+      "65 suites, each with a microwave and mini-fridge",
+      "About 3.1 miles (roughly 7 minutes) to the Micron site at 5171 Route 31, Clay",
+      "Weekly and monthly stays for project crews and contractors",
+      "Group room blocks for crews, teams and events",
       "Free hot breakfast, parking and Wi-Fi",
-      "Indoor pool and fitness center",
-      "Pet-friendly stays; contact us for current pet policies",
-      "Convenient access from I-81 Exit 98"
+      "Indoor pool and fitness center, off I-81 Exit 98"
     ],
-    "intro": "Looking for a hotel near Syracuse, NY? The Cicero Grand is a 65-suite hotel in Cicero, off I-81 Exit 98. Suites include a microwave and mini-fridge, with free hot breakfast, parking and Wi-Fi. Choose a stay for business travel, family visits, Micron project work or an event at our on-site event center.",
+    "intro": "The Cicero Grand is a 65-suite hotel in Cicero, in Syracuse North off I-81 Exit 98. The Micron site in Clay is about 3.1 miles away, roughly 7 minutes by car. Every suite has a microwave and mini-fridge, and every stay includes free hot breakfast, parking and Wi-Fi. Book a suite online in a few taps, or send us your crew size and dates for a company, long-stay or group rate.",
     "why": [
       {
-        "title": "All-suite stays",
-        "body": "Explore our room layouts and choose the suite that fits your party. Every suite has a microwave and mini-fridge, not a kitchenette."
+        "title": "Every room is a suite",
+        "body": "Choose a king or two-queen suite with room to spread out after a long shift. Every suite has a microwave and mini-fridge, not a kitchenette."
       },
       {
-        "title": "A Cicero base for Central New York",
-        "body": "Use I-81 to reach Syracuse-area destinations. Check current navigation for your airport, worksite or event route."
+        "title": "Close to Micron in Clay",
+        "body": "The Micron site at 5171 Route 31 is about 3.1 miles away, roughly 7 minutes in typical traffic. Use the gate or meeting point your employer gives you."
+      },
+      {
+        "title": "Built for crews and longer stays",
+        "body": "Ask about weekly and monthly stays, multiple rooms for a project crew, and billing set up with your quote."
+      },
+      {
+        "title": "Group room blocks",
+        "body": "Hold a block of suites for a crew rotation, a team, a wedding or an event at our on-site event center."
       },
       {
         "title": "Breakfast and parking included",
-        "body": "Enjoy free hot breakfast, hotel parking and Wi-Fi during your stay. Ask the front desk about breakfast hours or special parking needs."
+        "body": "Free hot breakfast, free parking and free Wi-Fi come with every stay, plus an indoor pool and fitness center."
       },
       {
-        "title": "More ways to unwind",
-        "body": "Enjoy the indoor pool and fitness center. Contact the hotel for current hours and pet policies."
+        "title": "Easy to reach Syracuse",
+        "body": "Off I-81 Exit 98. Syracuse Airport is about 5.9 miles (roughly 8 minutes) and downtown Syracuse about 10.8 miles (roughly 13 minutes)."
       }
     ],
     "nearby": [
-      "Syracuse Hancock International Airport",
-      "Micron project site in Clay, NY",
-      "Downtown Syracuse",
-      "Destiny USA",
+      "Micron site, 5171 Route 31, Clay: about 3.1 miles, ~7 minutes",
+      "Syracuse Hancock International Airport: about 5.9 miles, ~8 minutes",
+      "Destiny USA: about 9.4 miles, ~11 minutes",
+      "Downtown Syracuse (Clinton Square): about 10.8 miles, ~13 minutes",
       "Syracuse University and JMA Wireless Dome",
       "NYS Fairgrounds"
     ],
     "faqs": [
       {
         "q": "Where is Cicero Grand?",
-        "a": "The Cicero Grand is at 5875 Carmenica Drive, Cicero, NY 13039, off I-81 Exit 98. Use current navigation for your route and allow for traffic."
+        "a": "The Cicero Grand is at 5875 Carmenica Drive, Cicero, NY 13039, in Syracuse North off I-81 Exit 98."
+      },
+      {
+        "q": "How far is Cicero Grand from Micron in Clay?",
+        "a": "The Micron site at 5171 Route 31 in Clay is about 3.1 miles away, roughly 7 minutes in typical traffic. Check live navigation for the gate your employer gives you."
+      },
+      {
+        "q": "Do you offer rates for project crews and longer stays?",
+        "a": "Yes. Send your company name, number of rooms, start date and expected length of stay through the rate request form, or call sales at (315) 715-7410. We will reply with availability and a quote."
+      },
+      {
+        "q": "Can I book a group room block?",
+        "a": "Yes. Request a block of suites for a crew, team, wedding or event. Rates, deposits and cancellation terms are confirmed in your quote; a request does not hold rooms until it is confirmed."
       },
       {
         "q": "What is included with my stay?",
-        "a": "Free hot breakfast, parking and Wi-Fi, with access to our indoor pool and fitness center. Check your selected rate for its full terms."
-      },
-      {
-        "q": "Do you offer extended stays for Micron contractors?",
-        "a": "Yes. Contact sales at (315) 715-7410 about weekly or monthly options, crew room counts and current availability."
+        "a": "Free hot breakfast, parking and Wi-Fi, with access to the indoor pool and fitness center."
       },
       {
         "q": "Do the suites have kitchenettes?",
@@ -934,16 +950,16 @@
         "label": "Suites and rooms"
       },
       {
-        "href": "/amenities",
-        "label": "Hotel amenities"
-      },
-      {
-        "href": "/contact",
-        "label": "Contact Cicero Grand"
+        "href": "/micron-crew-long-stay",
+        "label": "Micron crew long stays"
       },
       {
         "href": "/hotels-near-micron",
         "label": "Hotel near Micron"
+      },
+      {
+        "href": "/corporate",
+        "label": "Corporate rates"
       },
       {
         "href": "/hotels-near-syracuse-airport",
