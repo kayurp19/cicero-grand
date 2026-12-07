@@ -42,8 +42,8 @@ export const PAGE_SEO: Record<string, { title: string; description: string }> = 
     description: "Explore direct-booking perks at The Cicero Grand: room upgrades and late checkout subject to availability, a return-stay offer, and a welcome amenity.",
   },
   "/": {
-    title: "Cicero Grand - Syracuse North | All-Suite Hotel in Cicero, NY",
-    description: "Stay at Cicero Grand - Syracuse North, an all-suite hotel off I-81 in Cicero, NY. Enjoy free hot breakfast, an indoor pool and free parking. Book direct.",
+    title: "Cicero Grand - Syracuse North | All-Suite Hotel Near Syracuse, NY",
+    description: "All-suite hotel in Syracuse North, off I-81 Exit 98 in Cicero, NY. Free hot breakfast, indoor pool and free parking, about 13 minutes to downtown Syracuse. Book direct.",
   },
   "/rooms": {
     title: "Hotel Suites in Cicero, NY | Cicero Grand - Syracuse North",
@@ -74,8 +74,8 @@ export const PAGE_SEO: Record<string, { title: string; description: string }> = 
     description: "See real photos of Cicero Grand's ballroom, suites, lobby, indoor pool and breakfast spaces in Cicero, NY. Explore the gallery and plan your visit.",
   },
   "/hotels-syracuse-ny": {
-    title: "All-Suite Hotel Near Syracuse & Micron | Cicero Grand - Syracuse North",
-    description: "All-suite hotel in Cicero, Syracuse North, about 3 miles from Micron in Clay. Free breakfast and parking. Book a suite or request a crew, long-stay or group rate.",
+    title: "Hotels in Syracuse, NY | All-Suite Stays at Cicero Grand - Syracuse North",
+    description: "All-suite hotel in Syracuse North, off I-81 Exit 98. About 8 minutes to the airport and 13 to downtown Syracuse. Free breakfast and parking. Book direct.",
   },
   "/hotel-syracuse-ny": {
     title: "Syracuse Visitor Guide from Cicero | Cicero Grand - Syracuse North",

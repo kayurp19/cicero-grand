@@ -35,7 +35,7 @@ const weddingsSchema = [
       "postalCode": "13039",
       "addressCountry": "US"
     },
-    "geo": { "@type": "GeoCoordinates", "latitude": 43.1709, "longitude": -76.1146 }
+    "geo": { "@type": "GeoCoordinates", "latitude": 43.1819, "longitude": -76.1145 }
   },
   {
     "@context": "https://schema.org",
@@ -86,7 +86,7 @@ const corporateSchema = [
       "postalCode": "13039",
       "addressCountry": "US"
     },
-    "geo": { "@type": "GeoCoordinates", "latitude": 43.1709, "longitude": -76.1146 }
+    "geo": { "@type": "GeoCoordinates", "latitude": 43.1819, "longitude": -76.1145 }
   },
   {
     "@context": "https://schema.org",
@@ -101,8 +101,8 @@ const corporateSchema = [
 
 const ROUTE_SCHEMA: Record<string, { title: string; description: string; schema: object[] }> = {
   "/": {
-    title: "Cicero Grand · All-Suite Hotel · Free Breakfast + Pool · Cicero NY",
-    description: "All-suite hotel off I-81 Exit 98, 10 min from downtown Syracuse & 6 min from Micron. Free hot breakfast, indoor heated pool, free parking, pet friendly. Explore our direct-booking perks. Call (315) 752-0150.",
+    title: "Cicero Grand - Syracuse North | All-Suite Hotel Near Syracuse, NY",
+    description: "All-suite hotel in Syracuse North, off I-81 Exit 98 in Cicero, NY. Free hot breakfast, indoor pool and free parking, about 13 minutes to downtown Syracuse. Book direct.",
     schema: [],
   },
   "/rooms": {
