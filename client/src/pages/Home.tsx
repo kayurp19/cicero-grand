@@ -17,10 +17,12 @@ const tickerItems = [
   'Pet friendly',
   'Free parking',
   'Off I-81 · Exit 98',
-  '7 minutes to Micron build',
-  'Boat parking + shore power',
+  '13 min to downtown Syracuse',
   'Near Syracuse Airport',
+  'On-site event center',
+  'Boat parking + shore power',
   '8 min to Oneida Shores',
+  '7 min to Micron in Clay',
 ];
 
 const ICONS = {
@@ -34,9 +36,9 @@ export default function Home() {
   const testimonials = useContent<typeof testimonialsSeed>('testimonials');
 
   useSeo({
-    title: 'Cicero Grand · All-Suite Hotel · Boat Parking + Free Breakfast · Cicero NY',
+    title: 'Cicero Grand - Syracuse North | All-Suite Hotel Near Syracuse, NY',
     description:
-      'All-suite hotel off I-81 Exit 98. Free boat trailer parking with shore power, indoor pool, free hot breakfast, pet friendly. 7 min to Micron, 8 min to Oneida Shores. Book direct — (315) 752-0150.',
+      'All-suite hotel in Syracuse North, off I-81 Exit 98 in Cicero, NY. Free hot breakfast, indoor pool and free parking, about 13 minutes to downtown Syracuse. Book direct.',
     canonicalPath: '/',
     ogImage: '/photos/exterior-entrance.jpg',
     jsonLd: [
@@ -46,7 +48,7 @@ export default function Home() {
         '@id': `${SITE.url}/#hotel`,
         name: SITE.name,
         description:
-          'All-suite hotel near Syracuse, NY — 7 min from Micron, 8 min from Oneida Shores boat launch. Free boat trailer parking with 30+ shore-power outlets. Indoor pool, free hot breakfast, pet friendly.',
+          'All-suite hotel in Syracuse North, off I-81 Exit 98 in Cicero, NY. About 8 minutes to Syracuse Hancock Airport and 13 minutes to downtown Syracuse, with an on-site event center. Free hot breakfast, indoor pool, free parking and Wi-Fi.',
         url: SITE.url,
         telephone: SITE.phone,
         email: SITE.email,
@@ -55,7 +57,6 @@ export default function Home() {
         priceRange: SITE.priceRange,
         checkinTime: SITE.checkIn,
         checkoutTime: SITE.checkOut,
-        starRating: { '@type': 'Rating', ratingValue: '3' },
         address: {
           '@type': 'PostalAddress',
           streetAddress: SITE.street,
@@ -69,6 +70,7 @@ export default function Home() {
           latitude: SITE.latitude,
           longitude: SITE.longitude,
         },
+        hasMap: 'https://www.google.com/maps?cid=2581766694669968899',
         amenityFeature: [
           { '@type': 'LocationFeatureSpecification', name: 'Free Breakfast', value: true },
           { '@type': 'LocationFeatureSpecification', name: 'Free Parking', value: true },
@@ -225,7 +227,7 @@ export default function Home() {
             <div className="grid grid-cols-12 gap-6 mt-16">
               <div className="col-span-12 md:col-span-3" />
               <p className="col-span-12 md:col-span-6 text-lg leading-relaxed text-muted-foreground">
-                Off I-81 at Exit 98, the Cicero Grand is <Link href="/hotels-syracuse-ny" className="underline underline-offset-4 text-foreground hover:text-primary" data-testid="link-home-syracuse-hotels">an all-suite hotel in Syracuse North</Link>, about 7 minutes from the Micron site in Clay and close to Syracuse, the airport, the Finger Lakes, and Oneida Lake. Every room is a suite. Breakfast is hot. Parking is free. The pool is open year-round.
+                Off I-81 at Exit 98, the Cicero Grand is <Link href="/hotels-syracuse-ny" className="underline underline-offset-4 text-foreground hover:text-primary" data-testid="link-home-syracuse-hotels">an all-suite hotel in Syracuse North</Link>, about 13 minutes to downtown Syracuse and 8 to Syracuse Hancock Airport, with Destiny USA, Oneida Lake and the Micron site in Clay all close by. Every room is a suite. Breakfast is hot. Parking is free. The pool is open year-round.
               </p>
               <Link
                 href="/rooms"
