@@ -718,7 +718,7 @@ export async function registerRoutes(
         <p style="font-family:system-ui,sans-serif;font-size:14px;line-height:1.6;color:#1a1a1a;margin:24px 0 0;">Questions? Reply to this email or call <a href="tel:+13157520150" style="color:#a36b3f;text-decoration:none;font-weight:600;">(315) 752-0150</a>.</p>
         <div style="margin-top:32px;padding-top:20px;border-top:1px solid #d4cdb8;font-family:system-ui,sans-serif;font-size:12px;color:#6b6b6b;line-height:1.55;">
           The Cicero Grand · 5875 Carmenica Drive, Cicero, NY 13039<br>
-          <a href="mailto:hello@cicerogrand.com" style="color:#a36b3f;text-decoration:none;">hello@cicerogrand.com</a> · <a href="tel:+13157520150" style="color:#a36b3f;text-decoration:none;">(315) 752-0150</a> · <a href="https://www.cicerogrand.com" style="color:#a36b3f;text-decoration:none;">www.cicerogrand.com</a>
+          <a href="mailto:sales@cicerogrand.com" style="color:#a36b3f;text-decoration:none;">sales@cicerogrand.com</a> · <a href="tel:+13157520150" style="color:#a36b3f;text-decoration:none;">(315) 752-0150</a> · <a href="https://www.cicerogrand.com" style="color:#a36b3f;text-decoration:none;">www.cicerogrand.com</a>
         </div>
       </div>
     `;
