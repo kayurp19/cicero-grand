@@ -323,7 +323,7 @@ const SECTIONS: Section[] = [
               <span className="text-foreground/60"> · authentic Mexican, dine-in &amp; takeout</span>
             </li>
             <li>
-              <span className="font-semibold">Moe's Southwest Grill</span> — near I-81 Exit 31, Cicero
+              <span className="font-semibold">Moe's Southwest Grill</span> — Cicero
               <span className="text-foreground/60"> · quick Tex-Mex</span>
             </li>
           </ul>

@@ -12,11 +12,11 @@
     },
     {
       "q": "Is The Cicero Grand close to Destiny USA?",
-      "a": "Yes \u2014 thirteen minutes south on I-81 to Destiny USA, New York's largest shopping center with 250+ stores, restaurants, and entertainment."
+      "a": "Yes \u2014 eleven minutes south on I-81 to Destiny USA, New York's largest shopping center with 250+ stores, restaurants, and entertainment."
     },
     {
       "q": "How far are we from the JMA Wireless Dome and Syracuse University?",
-      "a": "Fourteen minutes to the JMA Wireless Dome and the SU campus. We're a popular choice for SU football, basketball, and lacrosse weekends, parents weekends, recruiting visits, and graduations."
+      "a": "Sixteen minutes to the JMA Wireless Dome and the SU campus. We're a popular choice for SU football, basketball, and lacrosse weekends, parents weekends, recruiting visits, and graduations."
     },
     {
       "q": "How close is the hotel to the Empower FCU Amphitheater at Lakeview?",
@@ -334,7 +334,7 @@
       "items": [
         {
           "name": "Salmon River (Pulaski)",
-          "address": "I-81 Exit 36, Pulaski, NY",
+          "address": "Pulaski, NY",
           "note": "38 min",
           "tag": "World-class steelhead and salmon fishing \u00b7 Sept\u2013Apr"
         },
@@ -1467,7 +1467,7 @@
   "transit": {
     "title": "Getting around",
     "items": [
-      "Syracuse Hancock International Airport (SYR) \u2014 14 min \u00b7 direct flights to ATL, DCA, ORD, JFK, BOS, CLT, MCO and more",
+      "Syracuse Hancock International Airport (SYR) \u2014 8 min \u00b7 direct flights to ATL, DCA, ORD, JFK, BOS, CLT, MCO and more",
       "I-81 Exit 98 \u2014 directly off the highway \u00b7 north to Watertown / 1000 Islands, south to Binghamton & NYC",
       "I-90 NY State Thruway \u2014 8 min \u00b7 Buffalo (2.5 hr west), Albany (2 hr east)",
       "Amtrak Syracuse Station \u2014 18 min \u00b7 daily service to NYC, Toronto, Chicago",

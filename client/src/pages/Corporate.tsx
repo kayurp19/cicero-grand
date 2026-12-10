@@ -20,7 +20,7 @@ const employers: Employer[] = [
     path: '/hotels-near-micron',
     name: 'Micron Technology Megafab',
     short: 'Micron',
-    drive: '6 minutes',
+    drive: '7 minutes',
     hook: 'Closest full-service hotel to the Clay build site. Long-stay rates for crews, vendors, engineers.',
     category: 'tech',
   },
@@ -93,7 +93,7 @@ const employers: Employer[] = [
     name: 'St. Joseph\u2019s Health Hospital',
     short: 'St. Joseph\u2019s',
     drive: '15 minutes',
-    hook: 'Patient family rates. Real suites with kitchenette, ADA rooms available.',
+    hook: 'Patient family rates. Suites with a microwave and mini-fridge, ADA rooms available.',
     category: 'medical',
   },
   {
@@ -245,10 +245,9 @@ export default function Corporate() {
                   The closest all-suite hotel to the corporate corridor north of Syracuse.
                 </h2>
                 <p className="mt-6 text-lg leading-relaxed text-foreground/85 max-w-prose">
-                  Off I-81 Exit 30 in Cicero, minutes from the Micron Megafab site, SRC/SRCTec,
+                  Off I-81 Exit 98 in Cicero, minutes from the Micron Megafab site, SRC/SRCTec,
                   Lockheed Martin, RTX/Raytheon, National Grid, and the full Syracuse medical
-                  corridor. Every room is a real suite with kitchenette &mdash; not a repackaged
-                  standard room.
+                  corridor. Every room is a suite with a microwave and mini-fridge.
                 </p>
                 <ul className="mt-8 space-y-3">
                   {[
@@ -407,9 +406,8 @@ export default function Corporate() {
                   Weekly and monthly rates for crews on assignment.
                 </h2>
                 <p className="mt-5 text-lg leading-relaxed text-foreground/85">
-                  Every room at The Cicero Grand is a real all-suite room with kitchenette &mdash;
-                  microwave, full-size refrigerator, and space to actually live for a week or a
-                  month. Weekly and monthly discounts apply automatically at 7+ and 28+ nights.
+                  Every room at The Cicero Grand is a suite with a microwave, mini-fridge, and
+                  space to actually live for a week or a month. Weekly and monthly discounts apply automatically at 7+ and 28+ nights.
                 </p>
                 <Link
                   href="/micron-crew-long-stay"
@@ -427,7 +425,7 @@ export default function Corporate() {
                   <h3 className="font-display text-2xl tracking-tight mb-6">What&apos;s included</h3>
                   <ul className="space-y-3">
                     {[
-                      'Kitchenette in every suite (microwave, full-size fridge)',
+                      'Microwave and mini-fridge in every suite',
                       'Free hot breakfast, 7 days a week',
                       'Free self-parking',
                       'Free high-speed Wi-Fi',

@@ -562,7 +562,7 @@ export default function Home() {
               { href: '/event-center/weddings', title: 'Wedding Venues in Syracuse, NY', desc: 'Rated 5.0/5.0 on WeddingWire. Bring your own caterer, on-site suites for guests, and a Getting Ready Room.' },
               { href: '/event-center/corporate-meetings', title: 'Corporate Meeting Rooms Syracuse', desc: 'Half-day, full-day, and multi-day meetings 7 min from Micron. Free A/V, Wi-Fi, and parking.' },
               { href: '/hotels-syracuse-ny', title: 'Hotels in Syracuse, NY', desc: 'All-suite hotel in Syracuse North, about 7 min from Micron. Book a suite, or request a crew, long-stay or group rate.' },
-              { href: '/hotels-near-destiny-usa', title: 'Hotels Near Destiny USA', desc: '15 minutes from Destiny USA — shopping, dining, and go-karts — with free breakfast and free parking.' },
+              { href: '/hotels-near-destiny-usa', title: 'Hotels Near Destiny USA', desc: '11 minutes from Destiny USA — shopping, dining, and go-karts — with free breakfast and free parking.' },
               { href: '/micron-crew-long-stay', title: 'Micron Crew Long-Stay', desc: 'Weekly and monthly rates for Micron contractors. 7 minutes to the Clay megafab, boat/truck parking, laundry on site.' },
               { href: '/event-center', title: 'Banquet Hall & Event Center', desc: 'Weddings, showers, milestones, sports teams, celebrations of life. Up to 200 seated (350 standing cocktail) with in-house or outside catering.' },
             ].map((item) => (
