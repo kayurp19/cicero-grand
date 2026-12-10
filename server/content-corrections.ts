@@ -7,10 +7,15 @@ export function correctLegacyOccupancy(key: string, content: unknown): unknown {
   return {
     ...site,
     ...(site.name === "The Cicero Grand" ? { name: "Cicero Grand - Syracuse North" } : {}),
+    ...(typeof site.shortDescription === "string"
+      ? { shortDescription: site.shortDescription.replace("6 minutes from the Micron build", "7 minutes from the Micron build") }
+      : {}),
     highlights: site.highlights.map((highlight) =>
       highlight === "All-suite hotel — every room sleeps four"
         ? "All-suite hotel — room occupancy varies by suite"
-        : highlight,
+        : typeof highlight === "string"
+          ? highlight.replace("6 minutes from the Micron build", "7 minutes from the Micron build")
+          : highlight,
     ),
   };
 }

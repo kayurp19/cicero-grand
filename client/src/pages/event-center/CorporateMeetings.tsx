@@ -18,7 +18,7 @@ export default function CorporateMeetings() {
   useSeo({
     title: 'Meeting Rooms Syracuse NY · Free A/V, Wi-Fi & Parking | The Cicero Grand',
     description:
-      'Conference & meeting rooms 6 min from Micron, off I-81 Exit 98. Free A/V, Wi-Fi & parking. Catered breakfast and lunch packages. Discounted suite blocks for out-of-town attendees. Call (315) 752-0150.',
+      'Conference & meeting rooms 7 min from Micron, off I-81 Exit 98. Free A/V, Wi-Fi & parking. Catered breakfast and lunch packages. Discounted suite blocks for out-of-town attendees. Call (315) 752-0150.',
     canonicalPath: '/event-center/corporate-meetings',
     ogImage: '/photos/cicero-grand-ballroom-wide.jpg',
     jsonLd: [
