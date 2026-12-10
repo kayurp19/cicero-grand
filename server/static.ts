@@ -157,7 +157,7 @@ const ROUTE_SCHEMA: Record<string, { title: string; description: string; schema:
   },
   "/contact": {
     title: "Contact The Cicero Grand · (315) 752-0150 · Cicero NY",
-    description: "The Cicero Grand · 5875 Carmenica Dr, Cicero, NY 13039 · (315) 752-0150. Front desk 24/7. Book direct or email hello@cicerogrand.com.",
+    description: "The Cicero Grand · 5875 Carmenica Dr, Cicero, NY 13039 · (315) 752-0150. Front desk 24/7. Book direct or email sales@cicerogrand.com.",
     schema: [],
   },
   "/gallery": {

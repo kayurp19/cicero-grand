@@ -292,12 +292,12 @@ export default function Corporate() {
                       <span className="text-lg tabular-nums">(315) 752-0150</span>
                     </a>
                     <a
-                      href="mailto:hello@cicerogrand.com?subject=Corporate%20rate%20%2F%20direct%20billing%20inquiry"
+                      href="mailto:sales@cicerogrand.com?subject=Corporate%20rate%20%2F%20direct%20billing%20inquiry"
                       className="flex items-center gap-3 text-background hover:opacity-80 transition-opacity"
                       data-testid="link-corporate-email"
                     >
                       <Mail className="w-5 h-5" />
-                      <span className="text-lg">hello@cicerogrand.com</span>
+                      <span className="text-lg">sales@cicerogrand.com</span>
                     </a>
                   </div>
                   <Link
@@ -466,7 +466,7 @@ export default function Corporate() {
                 (315) 752-0150
               </a>
               <a
-                href="mailto:hello@cicerogrand.com?subject=Corporate%20rate%20%2F%20direct%20billing%20inquiry"
+                href="mailto:sales@cicerogrand.com?subject=Corporate%20rate%20%2F%20direct%20billing%20inquiry"
                 className="inline-flex items-center gap-2 border border-background/30 text-background px-8 py-4 rounded-full font-medium hover:bg-background/10 transition-colors"
                 data-testid="button-corporate-email"
               >

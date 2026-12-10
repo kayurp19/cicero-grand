@@ -108,7 +108,7 @@ export default function Home() {
           { '@type': 'SiteNavigationElement', position: 5, name: 'Amenities', description: 'Free hot breakfast, indoor heated pool, 24-hour fitness, free parking, pet-friendly, free WiFi.', url: `${SITE.url}/amenities` },
           { '@type': 'SiteNavigationElement', position: 6, name: 'Micron Crew Long-Stay', description: 'Weekly and monthly long-stay rates for Micron contractors and project crews.', url: `${SITE.url}/micron-crew-long-stay` },
           { '@type': 'SiteNavigationElement', position: 7, name: 'Direct Booking Perks', description: 'Direct-booking perks: upgrades and late checkout subject to availability, a welcome amenity, and a return-stay offer.', url: `${SITE.url}/direct-perks` },
-          { '@type': 'SiteNavigationElement', position: 8, name: 'Contact', description: 'Front desk, sales, and reservations: hello@cicerogrand.com · (315) 752-0150.', url: `${SITE.url}/contact` },
+          { '@type': 'SiteNavigationElement', position: 8, name: 'Contact', description: 'Front desk, sales, and reservations: sales@cicerogrand.com · (315) 752-0150.', url: `${SITE.url}/contact` },
         ],
       },
       {
