@@ -68,6 +68,8 @@ export function useSeo({ title, description, canonicalPath, ogImage, jsonLd, noi
     }
 
     // Inject / replace JSON-LD
+    // Server-rendered landing schema is replaced by the page's own JSON-LD.
+    document.head.querySelectorAll('script[data-ssr-landing]').forEach((el) => el.remove());
     let scriptEl = document.head.querySelector<HTMLScriptElement>(`script#${JSONLD_ID}`);
     if (jsonLd) {
       if (!scriptEl) {
