@@ -363,7 +363,42 @@ export function injectRouteSchema(html: string, route: string): string {
       <meta name="twitter:image:alt" content="The actual Cicero Grand ballroom in Cicero, NY" />
     </head>`);
   }
+  if (landing) out = injectLandingContent(out, landing as any);
   return out;
+}
+
+// Crawler-visible landing page content. React's createRoot replaces this on
+// mount, so visitors see the normal page; search engines get the copy, FAQs
+// and internal links in the first HTML response.
+function injectLandingContent(html: string, page: any): string {
+  const esc = (v: unknown) => String(v ?? "")
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  const list = (items: unknown[] | undefined) =>
+    items?.length ? `<ul>${items.map(i => `<li>${esc(i)}</li>`).join("")}</ul>` : "";
+  const why = Array.isArray(page.why)
+    ? page.why.map((w: any) => `<h3>${esc(w.title)}</h3><p>${esc(w.body)}</p>`).join("") : "";
+  const faqs = Array.isArray(page.faqs) ? page.faqs : [];
+  const faqHtml = faqs.map((f: any) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join("");
+  const links = Array.isArray(page.internalLinks)
+    ? `<ul>${page.internalLinks.map((l: any) => `<li><a href="${esc(l.href)}">${esc(l.label)}</a></li>`).join("")}</ul>` : "";
+  const body = `<main id="ssr-landing"><h1>${esc(page.h1)}</h1><p>${esc(page.subtitle)}</p>${list(page.highlights)}<p>${esc(page.intro)}</p>${why}${page.nearby?.length ? `<h2>Nearby</h2>${list(page.nearby)}` : ""}${faqs.length ? `<h2>Frequently asked questions</h2>${faqHtml}` : ""}${links}<p><a href="/rooms">See suites and book direct</a> or call <a href="tel:+13157520150">(315) 752-0150</a>.</p></main>`;
+  const schema: object[] = [{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
+      { "@type": "ListItem", position: 2, name: page.h1, item: `${SITE_URL}${page.path}` },
+    ],
+  }];
+  if (faqs.length) schema.push({
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((f: any) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+  });
+  const blocks = schema.map(s => `<script type="application/ld+json" data-ssr-landing="1">${JSON.stringify(s).replace(/</g, "\\u003c")}</script>`).join("\n");
+  return html
+    .replace("</head>", `${blocks}\n</head>`)
+    .replace('<div id="root"></div>', `<div id="root">${body}</div>`);
 }
 
 export function serveStatic(app: Express) {
