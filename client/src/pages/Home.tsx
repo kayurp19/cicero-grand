@@ -36,9 +36,9 @@ export default function Home() {
   const testimonials = useContent<typeof testimonialsSeed>('testimonials');
 
   useSeo({
-    title: 'Cicero Grand | All-Suite Hotel in Cicero, NY, Syracuse North',
+    title: 'Syracuse, NY All-Suite Hotel | Cicero Grand - Syracuse North',
     description:
-      'All-suite hotel in Cicero, NY at I-81 Exit 98, 13 minutes to downtown Syracuse. Free hot breakfast, indoor pool, free parking, 100% smoke free. Book direct for the best rate.',
+      'All-suite hotel in Syracuse North at I-81 Exit 98 in Cicero, NY, 13 minutes to downtown Syracuse. Free hot breakfast, indoor pool, free parking, 100% smoke free. Book direct.',
     canonicalPath: '/',
     ogImage: '/photos/exterior-entrance.jpg',
     jsonLd: [
@@ -560,11 +560,11 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
             {[
               { href: '/event-center/weddings', title: 'Wedding Venues in Syracuse, NY', desc: 'Rated 5.0/5.0 on WeddingWire. Bring your own caterer, on-site suites for guests, and a Getting Ready Room.' },
-              { href: '/event-center/corporate-meetings', title: 'Corporate Meeting Rooms Syracuse', desc: 'Half-day, full-day, and multi-day meetings 7 min from Micron. Free A/V, Wi-Fi, and parking.' },
-              { href: '/hotels-syracuse-ny', title: 'Hotels in Syracuse, NY', desc: 'All-suite hotel in Syracuse North, about 7 min from Micron. Book a suite, or request a crew, long-stay or group rate.' },
-              { href: '/hotels-near-destiny-usa', title: 'Hotels Near Destiny USA', desc: '11 minutes from Destiny USA — shopping, dining, and go-karts — with free breakfast and free parking.' },
+              { href: '/event-center/corporate-meetings', title: 'Corporate Meeting Rooms Syracuse', desc: 'Half-day, full-day and multi-day meetings 13 minutes from downtown Syracuse. Free A/V, Wi-Fi and parking.' },
+              { href: '/hotels-syracuse-ny', title: 'Hotels in Syracuse, NY', desc: 'All-suite hotel in Syracuse North at I-81 Exit 98, 13 minutes to downtown Syracuse. Free hot breakfast, indoor pool and free parking.' },
+              { href: '/hotels-near-destiny-usa', title: 'Hotels Near Destiny USA', desc: '11 minutes from Destiny USA for shopping, dining and go-karts, with free breakfast and free parking.' },
               { href: '/micron-crew-long-stay', title: 'Micron Crew Long-Stay', desc: 'Weekly and monthly rates for Micron contractors. 7 minutes to the Clay megafab, boat/truck parking, laundry on site.' },
-              { href: '/event-center', title: 'Banquet Hall & Event Center', desc: 'Weddings, showers, milestones, sports teams, celebrations of life. Up to 200 seated (350 standing cocktail) with in-house or outside catering.' },
+              { href: '/event-center', title: 'Banquet Hall & Event Center', desc: 'Weddings, showers, milestones, sports teams, celebrations of life. Up to 200 guests, with in-house or outside catering.' },
             ].map((item) => (
               <Link
                 key={item.href}

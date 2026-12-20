@@ -101,8 +101,8 @@ const corporateSchema = [
 
 const ROUTE_SCHEMA: Record<string, { title: string; description: string; schema: object[] }> = {
   "/": {
-    title: "Cicero Grand | All-Suite Hotel in Cicero, NY, Syracuse North",
-    description: "All-suite hotel in Cicero, NY at I-81 Exit 98, 13 minutes to downtown Syracuse. Free hot breakfast, indoor pool, free parking, 100% smoke free. Book direct for the best rate.",
+    title: "Syracuse, NY All-Suite Hotel | Cicero Grand - Syracuse North",
+    description: "All-suite hotel in Syracuse North at I-81 Exit 98 in Cicero, NY, 13 minutes to downtown Syracuse. Free hot breakfast, indoor pool, free parking, 100% smoke free. Book direct.",
     schema: [],
   },
   "/rooms": {
