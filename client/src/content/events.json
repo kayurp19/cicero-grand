@@ -1,17 +1,17 @@
 {
-  "intro": "Corporate meetings, conferences, banquets, reunions, holiday parties, and showers — flexible spaces, in-house catering, AV, and overnight accommodations all under one roof. Outside catering also welcome.",
+  "intro": "Corporate meetings, conferences, banquets, reunions, holiday parties and showers, with flexible spaces, in-house catering, AV and overnight suites at the hotel next door. Outside catering also welcome.",
   "spaces": [
     {
       "name": "The Ballroom",
       "size": "60ft × 46ft (2,760 sq ft)",
       "banquet": 200,
       "crescent": 160,
-      "theater": 250,
+      "theater": 200,
       "classroom": 150,
       "conference": 60,
       "uShape": 80,
       "hollowSquare": 75,
-      "reception": 350,
+      "reception": 200,
       "exhibits": 30
     },
     {

@@ -95,7 +95,7 @@ export default function SocialEvents() {
                   If it's worth <em className="italic font-light">celebrating</em>, we'll host it.
                 </h2>
                 <p className="text-lg text-muted-foreground leading-relaxed">
-                  Our 2,760 sq ft ballroom (60ft × 46ft) seats up to 200 at rounds, 250 theater-style, or 350 for a standing cocktail reception. Divide it in half for a smaller crowd (1,380 sq ft each) or use our 500 sq ft Oasis Room for showers, intimate dinners, and smaller meetings.
+                  Our 2,760 sq ft ballroom (60ft × 46ft) hosts up to 200 guests. Divide it in half for a smaller crowd (1,380 sq ft each) or use our 500 sq ft Oasis Room for showers, intimate dinners, and smaller meetings.
                 </p>
               </div>
               <div className="col-span-12 lg:col-span-6 grid grid-cols-2 gap-3">
