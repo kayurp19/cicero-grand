@@ -36,9 +36,9 @@ export default function Home() {
   const testimonials = useContent<typeof testimonialsSeed>('testimonials');
 
   useSeo({
-    title: 'Cicero Grand - Syracuse North | All-Suite Hotel Near Syracuse, NY',
+    title: 'Cicero Grand | All-Suite Hotel in Cicero, NY, Syracuse North',
     description:
-      'All-suite hotel in Syracuse North, off I-81 Exit 98 in Cicero, NY. Free hot breakfast, indoor pool and free parking, about 13 minutes to downtown Syracuse. Book direct.',
+      'All-suite hotel in Cicero, NY at I-81 Exit 98, 13 minutes to downtown Syracuse. Free hot breakfast, indoor pool, free parking, 100% smoke free. Book direct for the best rate.',
     canonicalPath: '/',
     ogImage: '/photos/exterior-entrance.jpg',
     jsonLd: [
@@ -48,7 +48,7 @@ export default function Home() {
         '@id': `${SITE.url}/#hotel`,
         name: SITE.name,
         description:
-          'All-suite hotel in Syracuse North, off I-81 Exit 98 in Cicero, NY. About 8 minutes to Syracuse Hancock Airport and 13 minutes to downtown Syracuse, with an on-site event center. Free hot breakfast, indoor pool, free parking and Wi-Fi.',
+          'All-suite hotel in Syracuse North, off I-81 Exit 98 in Cicero, NY. About 8 minutes to Syracuse Hancock Airport and 13 minutes to downtown Syracuse, with a separate event center. Free hot breakfast, indoor pool, free parking and Wi-Fi.',
         url: SITE.url,
         telephone: SITE.phone,
         email: SITE.email,
