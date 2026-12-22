@@ -375,7 +375,26 @@ export async function registerRoutes(
   });
 
   // ----- Public: contact form -----
+  // Spam guard for the contact forms: hidden trap field, too-fast submits,
+  // and no more than 5 submissions per IP in 10 minutes. Bots get a quiet "ok".
+  const contactHits = new Map<string, number[]>();
+  function looksLikeBot(req: Request): string {
+    const b = req.body || {};
+    if (String(b.company_website || "").trim()) return "trap field";
+    const started = Number(b.form_started_at);
+    if (started && Date.now() - started < 3000) return "too fast";
+    const ip = String(req.get("x-forwarded-for") || req.ip || "").split(",")[0].trim();
+    const now = Date.now();
+    const hits = (contactHits.get(ip) || []).filter((t) => now - t < 10 * 60 * 1000);
+    hits.push(now); contactHits.set(ip, hits);
+    if (contactHits.size > 5000) contactHits.clear();
+    if (hits.length > 5) return "too many";
+    return "";
+  }
+
   app.post("/api/contact", async (req, res) => {
+    const bot = looksLikeBot(req);
+    if (bot) { console.warn(`[contact] blocked (${bot})`); return res.json({ ok: true, id: 0 }); }
     const parse = insertContactSchema.safeParse(req.body);
     if (!parse.success) {
       return res

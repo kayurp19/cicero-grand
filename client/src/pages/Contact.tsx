@@ -60,6 +60,7 @@ export default function Contact() {
 
   const formRef = useRef<HTMLFormElement | null>(null);
   const submissionLocked = useRef(false);
+  const formStartedAt = useRef(Date.now());
 
   // Show event-lead fields for any event-related topic
   const isEventLead =
@@ -135,6 +136,7 @@ export default function Contact() {
     // Override message with composed version that includes event-lead details
     payload.message = composeMessageWithDetails(message);
     payload.topic = topic;
+    payload.form_started_at = String(formStartedAt.current);
     try {
       const res = await fetch('/api/contact', {
         method: 'POST',
@@ -272,6 +274,10 @@ export default function Contact() {
                 className="bg-card border border-card-border rounded-3xl p-7 lg:p-10 scroll-mt-24"
               >
                 <h3 className="font-display text-2xl tracking-tight mb-7">Send a message</h3>
+                {/* Spam trap: people never see or fill this; bots do. */}
+                <div aria-hidden="true" style={{ position: 'absolute', left: '-10000px', width: 1, height: 1, overflow: 'hidden' }}>
+                  <label>Leave this field blank<input type="text" name="company_website" tabIndex={-1} autoComplete="off" /></label>
+                </div>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
                   <label className="block">
                     <span className="text-xs uppercase tracking-[0.16em] text-muted-foreground">Name</span>
