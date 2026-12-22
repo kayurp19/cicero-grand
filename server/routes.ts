@@ -336,6 +336,23 @@ export async function registerRoutes(
     }
   });
 
+  // ----- Sales inquiries -> SUN Portal CRM -----
+  // Event, wedding, group and corporate inquiries become leads in the portal's
+  // Sales CRM (general questions are skipped there). Needs PORTAL_LEAD_KEY.
+  function sendToPortal(q: { ref: string; name: string; email: string; phone?: string | null; topic?: string | null; message: string }) {
+    const key = process.env.PORTAL_LEAD_KEY;
+    if (!key) return;
+    const url = (process.env.PORTAL_URL || "https://portal.sundhm.com") + "/api/public/website-lead";
+    fetch(url, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "X-Website-Key": key },
+      body: JSON.stringify({ site: "cicerogrand.com", ...q, phone: q.phone || "", topic: q.topic || "General question" }),
+      signal: AbortSignal.timeout(15000),
+    })
+      .then(async (r) => console.log(`[portal-lead] #${q.ref} -> ${r.status} ${(await r.text()).slice(0, 120)}`))
+      .catch((e) => console.error(`[portal-lead] #${q.ref} failed: ${e?.message || e}`));
+  }
+
   // ----- Public: contact form -----
   app.post("/api/contact", async (req, res) => {
     const parse = insertContactSchema.safeParse(req.body);
@@ -354,6 +371,7 @@ export async function registerRoutes(
     res.json({ ok: true, id: submission.id });
 
     const { name, email, phone, topic, message } = parse.data;
+    sendToPortal({ ref: String(submission.id), name, email, phone, topic, message });
     const subject = `New Cicero Grand inquiry: ${topic || "General question"} — ${name}`;
     const text = [
       `New inquiry from cicerogrand.com`,
