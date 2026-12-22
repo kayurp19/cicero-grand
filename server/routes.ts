@@ -341,17 +341,38 @@ export async function registerRoutes(
   // Sales CRM (general questions are skipped there). Needs PORTAL_LEAD_KEY.
   function sendToPortal(q: { ref: string; name: string; email: string; phone?: string | null; topic?: string | null; message: string }) {
     const key = process.env.PORTAL_LEAD_KEY;
-    if (!key) return;
+    if (!key) return Promise.resolve("no key");
     const url = (process.env.PORTAL_URL || "https://portal.sundhm.com") + "/api/public/website-lead";
-    fetch(url, {
+    return fetch(url, {
       method: "POST",
       headers: { "Content-Type": "application/json", "X-Website-Key": key },
       body: JSON.stringify({ site: "cicerogrand.com", ...q, phone: q.phone || "", topic: q.topic || "General question" }),
       signal: AbortSignal.timeout(15000),
     })
-      .then(async (r) => console.log(`[portal-lead] #${q.ref} -> ${r.status} ${(await r.text()).slice(0, 120)}`))
-      .catch((e) => console.error(`[portal-lead] #${q.ref} failed: ${e?.message || e}`));
+      .then(async (r) => { const t = `${r.status} ${(await r.text()).slice(0, 120)}`; console.log(`[portal-lead] #${q.ref} -> ${t}`); return t; })
+      .catch((e) => { console.error(`[portal-lead] #${q.ref} failed: ${e?.message || e}`); return `failed ${e?.message || e}`; });
   }
+
+  // Resend earlier submissions to the portal (ones sent before the hookup).
+  // Same key as above, sent as X-Website-Key. {dryRun:true, since} lists;
+  // {ids:[...]} sends. The portal ignores repeats and general questions.
+  app.post("/api/portal-resync", async (req, res) => {
+    const key = process.env.PORTAL_LEAD_KEY || "";
+    const got = String(req.get("x-website-key") || "");
+    const a = Buffer.from(got), b = Buffer.from(key);
+    if (!key || a.length !== b.length || !crypto.timingSafeEqual(a, b)) return res.status(401).json({ message: "Bad key" });
+    const items = await storage.listContacts(500);
+    if (req.body?.dryRun) {
+      const since = String(req.body.since || "");
+      return res.json({ items: items.filter((s) => !since || String(s.createdAt) >= since).map((s) => ({ id: s.id, name: s.name, topic: s.subject, createdAt: s.createdAt, email: s.email })) });
+    }
+    const ids: number[] = Array.isArray(req.body?.ids) ? req.body.ids.map(Number).slice(0, 50) : [];
+    const out: Record<number, string> = {};
+    for (const s of items.filter((x) => ids.includes(x.id))) {
+      out[s.id] = await sendToPortal({ ref: String(s.id), name: s.name, email: s.email, phone: s.phone, topic: s.subject, message: s.message });
+    }
+    return res.json({ results: out });
+  });
 
   // ----- Public: contact form -----
   app.post("/api/contact", async (req, res) => {
