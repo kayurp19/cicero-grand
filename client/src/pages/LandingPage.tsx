@@ -1,4 +1,5 @@
 import { Link } from 'wouter';
+import { hasTripDistance } from '@shared/trip-guide';
 import { ArrowUpRight, MapPin, Check, ChevronDown, Phone, Star } from 'lucide-react';
 import { PageHero } from '../components/PageHero';
 import { Reveal } from '../components/Reveal';
@@ -16,7 +17,8 @@ export default function LandingPage({ slug }: LandingPageProps) {
   const source = (landingData as any)[slug];
   if (!source) return null;
   const data = { ...source, ...PAGE_SEO[source.path] };
-  const correctedAdPage = ['syracuse-airport', 'micron', 'syracuse-hotels', 'syracuse-hotel', 'cicero-ny-hotels'].includes(slug);
+  const correctedAdPage = !hasTripDistance(data.venue) || ['syracuse-hotels', 'syracuse-hotel'].includes(slug);
+  const tripPage = ['destiny-usa', 'cicero-ny-hotels', 'pet-friendly-syracuse', 'crouse-hospital'].includes(slug);
   const links = relatedLinks(data.internalLinks, data.path);
 
   useSeo({
@@ -89,7 +91,7 @@ export default function LandingPage({ slug }: LandingPageProps) {
           </>
         }
         intro={data.subtitle}
-        compactTitle={['syracuse-airport', 'syracuse-hotels', 'syracuse-hotel'].includes(slug)}
+        compactTitle={tripPage || ['syracuse-airport', 'syracuse-hotels', 'syracuse-hotel'].includes(slug)}
         actions={slug === 'syracuse-hotels' ? <>
           <a href={SITE.bookingUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-full bg-white text-black px-5 h-11 text-sm font-medium" data-testid="hero-book">
             Check dates & book <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
@@ -97,7 +99,10 @@ export default function LandingPage({ slug }: LandingPageProps) {
           <a href="#rate-request" className="inline-flex items-center gap-2 rounded-full border border-white/60 text-white px-5 h-11 text-sm font-medium" data-testid="hero-rate-request">
             Request a crew or company rate
           </a>
-        </> : slug === 'syracuse-airport' ? <>
+        </> : slug === 'pet-friendly-syracuse' ? <>
+          <a href="tel:+13157520150" className="inline-flex items-center rounded-full bg-white text-black px-5 h-11 text-sm font-medium">Call to confirm pet availability</a>
+          <Link href="/rooms" className="text-white underline underline-offset-4">Compare suites</Link>
+        </> : slug === 'syracuse-airport' || tripPage ? <>
           <a href={SITE.bookingUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-full bg-white text-black px-5 h-11 text-sm font-medium">
             Check dates <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
           </a>
@@ -245,9 +250,9 @@ export default function LandingPage({ slug }: LandingPageProps) {
                   <h3 className="font-display text-2xl tracking-tight mt-3 mb-4">
                     {w.title}.
                   </h3>
-                  <p className="text-base text-muted-foreground leading-relaxed">
-                    {w.body}
-                  </p>
+                  <p className="text-base text-muted-foreground leading-relaxed">{w.body}</p>
+                  {i === 0 && slug === 'crouse-hospital' && <a className="mt-4 inline-block underline" href="https://www.crouse.org/directions/parking/">Crouse garage directions and fees</a>}
+                  {i === 0 && slug === 'destiny-usa' && <a className="mt-4 inline-block underline" href="https://www.destinyusa.com/">Destiny USA directory and hours</a>}
                 </div>
               </Reveal>
             ))}

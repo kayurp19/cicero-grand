@@ -1,10 +1,10 @@
 {
   "destiny-usa": {
     "path": "/hotels-near-destiny-usa",
-    "title": "Hotel Near Destiny USA | Cicero Grand - Syracuse North",
-    "description": "Visiting Destiny USA? Stay at Cicero Grand in Cicero, NY, with all-suite rooms, free breakfast and parking. Check dates and direct availability.",
-    "h1": "Hotels Near Destiny USA",
-    "subtitle": "Eleven minutes north on I-81 — a quiet all-suite base, and you still wake up at the mall before doors open.",
+    "title": "Hotel Near Destiny USA, Syracuse NY | Cicero Grand - Syracuse North",
+    "description": "Stay 9.4 miles north of Destiny USA in Cicero. Plan the drive to the mall, compare suites and enjoy free hotel parking, hot breakfast and an indoor pool.",
+    "h1": "Hotel near Destiny USA in Syracuse",
+    "subtitle": "About 11 minutes by car from the mall, with free hotel parking and hot breakfast.",
     "venue": {
       "name": "Destiny USA",
       "address": "9090 Destiny USA Dr, Syracuse, NY 13204",
@@ -13,99 +13,65 @@
     },
     "ogImage": "/photos/exterior-1.jpg",
     "highlights": [
-      "Eleven minutes south on I-81 — direct route, no toll",
-      "Suites with a microwave and mini-fridge; confirm occupancy",
-      "Free hot breakfast, indoor heated pool, fitness center",
-      "Free parking — cars, trucks, even tour buses",
-      "Pet-friendly rooms · 100% smoke-free property",
-      "Quiet all-suite rooms away from the mall crowds"
+      "9.4 miles to Destiny USA",
+      "Indoor pool and fitness center",
+      "Microwave and mini-fridge in each suite",
+      "Free Wi-Fi and hotel parking"
     ],
-    "intro": "Plan a shopping or entertainment visit to Destiny USA from an all-suite hotel in Cicero. Check current store, restaurant and attraction hours before travel, and allow time for the route to and from the mall. Our suites include a microwave and mini-fridge; confirm bedding and occupancy for your party when you choose your room.",
+    "intro": "From Cicero Grand - Syracuse North, take I-81 south toward Syracuse. For navigation, use 9090 Destiny USA Drive, Syracuse, NY 13204. Allow extra time for holiday traffic and finding a space near your entrance.",
     "why": [
       {
-        "title": "Suites with room to spread out",
-        "body": "Suites have a microwave and mini-fridge, not a kitchenette or full kitchen. Check the room description and contact the hotel about your stay requirements."
+        "title": "Choose your entrance",
+        "body": "If you have dinner or movie tickets, look up the venue on the mall directory before parking. Save a photo of your entrance for the return trip."
       },
       {
-        "title": "Eleven minutes door-to-door",
-        "body": "I-81 South, right into the Destiny USA lot. No surface streets, no city traffic, no parking garage hunt at the end of a long day."
+        "title": "Shopping with family",
+        "body": "Compare beds and guest limits before choosing a suite. The separate living area gives you a place to unpack purchases without covering the beds."
       },
       {
-        "title": "Built for shopping trips",
-        "body": "Free parking for whatever you're driving — sedan, SUV, full-size truck, tour bus. Free hot breakfast 6:30–9:30 AM. Coin laundry on-site for road trippers."
+        "title": "Heading back to Cicero",
+        "body": "Take I-81 north toward Exit 98. Use 5875 Carmenica Drive, Cicero, NY 13039 for the hotel."
       }
     ],
     "nearby": [
-      "Wonderworks Syracuse — inside Destiny USA",
-      "Apex Entertainment (bowling, go-karts, arcade) — inside Destiny USA",
-      "Cinemark Movie Theater — inside Destiny USA",
-      "Last Shot Distillery — inside Destiny USA",
-      "NBT Bank Stadium (Syracuse Mets) — 4 min from Destiny",
-      "Empower FCU Amphitheater — 5 min from Destiny"
+      "Onondaga Lake Park in Liverpool",
+      "Downtown Syracuse and Armory Square",
+      "New York State Fairgrounds"
     ],
     "faqs": [
       {
-        "q": "What's the closest hotel to Destiny USA?",
-        "a": "The Cicero Grand sits about eleven minutes north of Destiny USA on I-81, with all-suite rooms, free hot breakfast, an indoor pool and free parking."
+        "q": "Can I walk to Destiny USA?",
+        "a": "Plan to drive or arrange a ride. The mall is about 9.4 miles away by road and the usual route uses the interstate."
       },
       {
-        "q": "Is parking free near Destiny USA?",
-        "a": "Destiny USA itself offers free mall parking. The Cicero Grand also offers free parking for guests — including oversized parking for trucks and tour buses."
+        "q": "Is there a hotel shuttle to the mall?",
+        "a": "No. If you arrange a ride, agree on a specific mall entrance for pickup."
       },
       {
-        "q": "Can I walk to Destiny USA from the hotel?",
-        "a": "No — it's about eleven minutes by car. Walking is not practical (no pedestrian route along I-81). Plan to drive or rideshare."
-      },
-      {
-        "q": "How far is the Cicero Grand from Destiny USA?",
-        "a": "About 11 minutes (9.4 miles) south on I-81. Free parking at the mall."
-      },
-      {
-        "q": "Do you have a shuttle to Destiny USA?",
-        "a": "We do not offer a mall shuttle, but rideshare pickup at the front door runs about $12-15 one-way."
-      },
-      {
-        "q": "Is there a pool for after a day of shopping?",
-        "a": "Yes — heated indoor pool and a full 24-hour fitness center included with every stay."
+        "q": "Do restaurants and attractions follow store hours?",
+        "a": "Hours can differ. Check directly with each restaurant or attraction, especially for evening visits."
       }
     ],
     "internalLinks": [
       {
-        "href": "/hotels-near-syracuse-airport",
-        "label": "Hotels near Syracuse airport"
+        "href": "/cicero-ny-hotels",
+        "label": "Staying in Cicero"
       },
       {
-        "href": "/hotels-near-jma-wireless-dome",
-        "label": "Hotels near JMA Wireless Dome"
-      },
-      {
-        "href": "/hotels-near-micron",
-        "label": "Hotels near Micron Megafab"
-      },
-      {
-        "href": "/hotels-near-turning-stone",
-        "label": "Hotels near Turning Stone"
-      },
-      {
-        "href": "/hotels-near-empower-amphitheater",
-        "label": "Hotels near Empower Amphitheater"
-      },
-      {
-        "href": "/hotels-near-upstate-medical",
-        "label": "Hotels near Upstate Medical"
+        "href": "/pet-friendly-hotels-syracuse",
+        "label": "Traveling with pets"
       },
       {
         "href": "/hotels-near-nys-fair",
-        "label": "Hotels near the NY State Fair"
+        "label": "New York State Fair"
+      },
+      {
+        "href": "/area",
+        "label": "Syracuse area guide"
       }
     ],
-    "reviews": [
-      {
-        "rating": 5,
-        "author": "Business traveler · July 2025",
-        "text": "Suites are enormous, the bed is legitimately comfortable, and breakfast was hot at 6:15 AM when I needed it."
-      }
-    ]
+    "reviews": [],
+    "longContent": []
   },
   "syracuse-airport": {
     "path": "/hotels-near-syracuse-airport",
@@ -982,14 +948,14 @@
   },
   "cicero-ny-hotels": {
     "path": "/cicero-ny-hotels",
-    "title": "Hotel in Cicero, NY | All-Suite Stays at Cicero Grand - Syracuse North",
-    "description": "Stay at Cicero Grand in Cicero, NY, off I-81 Exit 98. Suites with a microwave and mini-fridge, free breakfast and parking. Check direct availability.",
-    "h1": "Your hotel in Cicero, NY",
-    "subtitle": "Stay at 5875 Carmenica Drive, off I-81 Exit 98, with all-suite rooms and a hotel team ready to help plan your visit.",
+    "title": "Hotel in Cicero, NY at I-81 Exit 98 | Cicero Grand - Syracuse North",
+    "description": "Stay in Cicero, NY near Oneida Lake, Brewerton and Clay. Find directions to Carmenica Drive, free parking, hot breakfast and suites for family or work trips.",
+    "h1": "Hotel in Cicero, NY off I-81",
+    "subtitle": "5875 Carmenica Drive, Cicero, NY 13039 · Exit 98",
     "venue": {
       "name": "Cicero, NY",
       "address": "5875 Carmenica Drive, Cicero, NY 13039",
-      "drive": "0 minutes",
+      "drive": "In Cicero",
       "miles": "I-81 Exit 98"
     },
     "ogImage": "/photos/exterior-1.jpg",
@@ -1001,19 +967,19 @@
       "24-hour front desk for late arrivals",
       "Ask about crew and group stays"
     ],
-    "intro": "Choose Cicero Grand when your visit brings you to Cicero, Brewerton or the northern Syracuse area. Our Carmenica Drive location gives you a base for local family visits, youth sports, Oneida Lake outings and project work in nearby Clay. Check live room availability for your dates, then contact the hotel about any special arrival or parking needs.",
+    "intro": "Cicero Grand - Syracuse North is in the Town of Cicero, north of downtown Syracuse. Use the Carmenica Drive address for directions, especially if your plans take you toward Brewerton or the western end of Oneida Lake.",
     "why": [
       {
-        "title": "Arrive in Cicero",
-        "body": "Use 5875 Carmenica Drive, Cicero, NY 13039 in your navigation. Check your route from I-81 before departure and allow for current roadwork and traffic."
+        "title": "Oneida Lake weekends",
+        "body": "Choose your launch or shoreline destination before setting out. For a boat trailer, call the front desk with your vehicle length to check parking before arrival."
       },
       {
-        "title": "Choose the right suite",
-        "body": "Suites include a microwave and mini-fridge, not a kitchenette or full kitchen. Confirm the selected room’s occupancy and bedding before booking; do not assume a sleeper sofa is available."
+        "title": "Family visits and tournaments",
+        "body": "Check the venue address against your game schedule and compare suite occupancy for your group. The indoor pool gives families an option between games."
       },
       {
-        "title": "Plan a local visit",
-        "body": "Tell us whether you are visiting family, attending a tournament or arranging project lodging. For several rooms, share your dates, room count and arrival schedule with our team."
+        "title": "Working in Clay",
+        "body": "Confirm your job site entrance rather than routing to the town center. For crews, share your dates, room count and parking needs with sales."
       }
     ],
     "nearby": [
@@ -1045,201 +1011,100 @@
         "a": "Use Check rates & book to see live availability in our booking engine. Review occupancy, taxes, fees and the cancellation terms of your selected rate before completing the reservation."
       }
     ],
-    "longContent": [
-      {
-        "h2": "Local stays, not a downtown address",
-        "body": "Cicero Grand is in Cicero, north of Syracuse. If your plans include downtown Syracuse or a campus event, check the route to the exact venue and its parking instructions. Hotel parking does not include parking at an attraction or event."
-      },
-      {
-        "h2": "Traveling with a team or crew",
-        "body": "Send the hotel your arrival and departure dates, number of rooms and any schedule changes you expect. Group availability, quoted rates, billing arrangements and cancellation terms must be confirmed in writing for your booking."
-      },
-      {
-        "h2": "Before you arrive",
-        "body": "Our front desk is staffed 24 hours. Let us know about a late arrival, an oversized vehicle or a pet before travel so we can confirm the arrangements that apply to your stay."
-      }
-    ],
+    "longContent": [],
     "internalLinks": [
       {
-        "href": "/hotel-syracuse-ny",
-        "label": "Hotel in Syracuse, NY"
+        "href": "/hotels-clay-ny",
+        "label": "Working in Clay"
       },
       {
-        "href": "/hotels-clay-ny",
-        "label": "Hotels in Clay, NY"
+        "href": "/hotels-near-syracuse-airport",
+        "label": "Syracuse airport guide"
+      },
+      {
+        "href": "/hotels-near-destiny-usa",
+        "label": "Shopping at Destiny USA"
       },
       {
         "href": "/pet-friendly-hotels-syracuse",
-        "label": "Pet-friendly hotels in Syracuse"
+        "label": "Traveling with pets"
       },
       {
-        "href": "/event-center",
-        "label": "Event Center & Weddings"
-      },
-      {
-        "href": "/micron-crew-long-stay",
-        "label": "Micron Crew Long-Stay"
-      },
-      {
-        "href": "/direct-perks",
-        "label": "Direct Booking Perks"
-      },
-      {
-        "href": "/hotels-liverpool-ny",
-        "label": "Hotels in Liverpool, NY"
+        "href": "/area",
+        "label": "Syracuse area guide"
       }
     ],
     "reviews": []
   },
   "pet-friendly-syracuse": {
     "path": "/pet-friendly-hotels-syracuse",
-    "title": "Pet-Friendly Hotels in Syracuse · Cicero Grand - Syracuse North",
-    "description": "Looking for pet-friendly hotels in Syracuse, NY? The Cicero Grand welcomes dogs and cats in our all-suite rooms. Free hot breakfast, indoor pool, free parking. Book direct.",
-    "h1": "Pet-Friendly Hotels in Syracuse, NY",
-    "subtitle": "All-suite rooms · separate living space for the pet · free hot breakfast for the humans · Onondaga Lake Park trails 10 minutes away.",
+    "title": "Pet-Friendly Hotel Near Syracuse, NY | Cicero Grand - Syracuse North",
+    "description": "Bringing a dog or cat to Cicero, NY? Check pet limits, the per-stay fee and walking options before reserving a pet-friendly suite off I-81 Exit 98.",
+    "h1": "Pet-friendly suites near Syracuse, NY",
+    "subtitle": "Dogs and cats are welcome in designated suites in Cicero, just off I-81 Exit 98.",
     "venue": {
       "name": "The Cicero Grand",
       "address": "5875 Carmenica Drive, Cicero, NY 13039",
-      "drive": "0 minutes",
+      "drive": "In Cicero",
       "miles": "I-81 Exit 98"
     },
     "ogImage": "/photos/exterior-1.jpg",
     "highlights": [
-      "Pet-friendly suites · dogs and cats welcome",
-      "All-suite layout — separate sleeping and living space for your pet",
-      "Onondaga Lake Park's 7-mile trail 10 minutes away",
-      "Free hot breakfast · indoor heated pool · free parking",
-      "Small pet fee · no breed restrictions on most stays",
-      "100% smoke-free property"
+      "Up to two pets per room",
+      "Typical weight limit: 50 lb",
+      "Pet fee charged per stay",
+      "Free hotel parking and hot breakfast"
     ],
-    "intro": "Traveling with a pet in the Syracuse area? The Cicero Grand welcomes dogs and cats in our all-suite rooms. The separate living area gives your pet some space of their own, and Onondaga Lake Park's trail loop is about 10 minutes away for longer walks. Free breakfast for you, free parking for the road trip, and a quiet night for everyone, including your travel companion.",
+    "intro": "Call Cicero Grand - Syracuse North at (315) 752-0150 before booking. Tell us your dates, the number of pets and their weights so we can confirm a suitable suite and the current fee.",
     "why": [
       {
-        "title": "Pet-friendly without being pet-only",
-        "body": "We welcome pets in designated suites, but we're a 100% smoke-free, family-friendly property. Your pet is treated like a guest — but the room is still clean and quiet for everyone."
+        "title": "Plan a walk before arrival",
+        "body": "There is no on-site lawn. Ask the front desk about nearby walking spots and check posted pet rules before visiting a park."
       },
       {
-        "title": "All-suite means your pet gets their own space",
-        "body": "Our all-suite rooms have a separate living area — perfect for a crate, a bed, or just a place for your pet to settle in."
+        "title": "Settle into your suite",
+        "body": "The living area gives you space for a crate or pet bed. Bring familiar bedding, food bowls and waste bags."
       },
       {
-        "title": "Good walks nearby",
-        "body": "Onondaga Lake Park's 7-mile trail is about 10 minutes away, and Cicero Swamp Wildlife Management Area is about 5 minutes away. Ask the front desk for nearby walking spots."
-      },
-      {
-        "title": "Reasonable pet fee, no surprise charges",
-        "body": "We charge a flat per-stay pet fee. No deep-cleaning surcharges, no by-the-night markups. Ask at booking."
+        "title": "Moving through the hotel",
+        "body": "Keep your pet on a leash or in a carrier in shared spaces. Coordinate housekeeping with the front desk."
       }
     ],
     "nearby": [
-      "Onondaga Lake Park — 10 min · 7-mile pet-friendly trail",
-      "Cicero Swamp Wildlife Management Area — 5 min",
-      "Brewerton Beach (Oneida Lake) — 7 min",
-      "Clay Pet Resort — 6 min · daycare and boarding",
-      "PetSmart Syracuse — 12 min",
-      "Pratt's Falls County Park — 25 min · pet-friendly hiking",
-      "Green Lakes State Park — 20 min · pets allowed on trails",
-      "Beaver Lake Nature Center — 20 min · seasonal pet access"
+      "Cicero and Brewerton",
+      "Syracuse Hancock International Airport",
+      "Oneida Lake"
     ],
     "faqs": [
       {
-        "q": "Is The Cicero Grand pet-friendly?",
-        "a": "Yes — pet-friendly suites available with a small per-stay pet fee. The all-suite layout gives your pet a separate living area to settle without sharing the bed."
+        "q": "Is the fee charged every night?",
+        "a": "The pet fee applies per stay. Call (315) 752-0150 for the current amount before you reserve."
       },
       {
-        "q": "What's the pet fee at The Cicero Grand?",
-        "a": "A small per-stay fee applies (not per night). For exact current pricing call (315) 752-0150 or check during the booking flow."
+        "q": "What if my pet is near the weight limit?",
+        "a": "Call with your pet’s weight to confirm eligibility before choosing your room. Not every suite is designated for pets."
       },
       {
-        "q": "Are there breed restrictions?",
-        "a": "We don't maintain a breed restriction list. We do ask that aggressive or untrained pets be crated when housekeeping enters the room."
-      },
-      {
-        "q": "How many pets can stay in one room?",
-        "a": "Two pets per room maximum, typical weight limit 50 lbs. Call ahead at (315) 752-0150 if you're close to either limit — we work with most travelers."
-      },
-      {
-        "q": "Can I leave my pet in the room while I'm out?",
-        "a": "We ask that pets not be left alone in the room. If you need to step out, please crate the pet or coordinate with the front desk so housekeeping can plan around it."
-      },
-      {
-        "q": "Where can I walk my dog near the hotel?",
-        "a": "The hotel does not have an on-site lawn, so plan walks nearby: Onondaga Lake Park's 7-mile paved loop is about 10 minutes away, and Cicero Swamp Wildlife Management Area is about 5 minutes away."
-      },
-      {
-        "q": "Is The Cicero Grand pet-friendly hotel near Syracuse Airport?",
-        "a": "Yes — about 8 minutes from Syracuse Hancock International Airport (SYR) via I-81 Exit 98. Good for layovers and early flights with a pet."
+        "q": "Can my pet stay alone in the suite?",
+        "a": "Please do not leave pets unattended. Speak with the front desk before making plans that take you away from your pet."
       }
     ],
-    "longContent": [
-      {
-        "h2": "Pet-friendly hotels in Syracuse · The Cicero Grand",
-        "body": "The Cicero Grand is one of the better pet-friendly options near Syracuse — not because of a marketing claim but because of the layout. Every room is an all-suite with a separate living area, which means your pet has space to settle without sharing the bed. We're about 13 minutes north of downtown Syracuse off I-81 Exit 98, with Onondaga Lake Park's 7-mile trail loop 10 minutes away, and a 24-hour front desk that won't be surprised when you check in with a Labrador, a Frenchie, or a senior cat in a carrier."
-      },
-      {
-        "h2": "Our pet policy in plain English",
-        "body": "Pet-friendly suites are available at The Cicero Grand. A small pet fee applies per stay (not per night). Two pets per room maximum, typical weight limit is 50 lbs (call ahead if you're close). All breeds welcome — we don't have a breed restriction list. We do ask that pets aren't left alone in the room while you're out (housekeeping concern). Pets must be on a leash or in a carrier in shared spaces. For specifics or large/special-needs pets, call (315) 752-0150."
-      },
-      {
-        "h2": "Why all-suite rooms work better for pets",
-        "body": "Suites have a microwave and mini-fridge, not a kitchenette or full kitchen. Check the room description and contact the hotel about your stay requirements."
-      },
-      {
-        "h2": "Dog-friendly things to do near The Cicero Grand",
-        "body": "Onondaga Lake Park has a 7-mile paved trail loop and several leash-friendly stretches — a good morning walk. Cicero Swamp Wildlife Management Area has off-leash trails (check current regulations). For dog-friendly patios, Tully's Good Times in Cicero and several Armory Square spots in downtown Syracuse welcome dogs.",
-        "list": [
-          "Onondaga Lake Park trail loop · 10 min",
-          "Cicero Swamp Wildlife Management Area · 5 min",
-          "Beaver Lake Nature Center · 18 min",
-          "Oneida Lake (Brewerton public beach) · 7 min",
-          "Highland Forest dog-friendly trails · 30 min",
-          "Green Lakes State Park · 25 min",
-          "Tully's Good Times patio · 5 min",
-          "Empire State Trail (Cicero stretch) · 5 min"
-        ]
-      },
-      {
-        "h2": "Pet-friendly hotels near Syracuse Hancock Airport",
-        "body": "If you're flying in or out with a pet, The Cicero Grand is about 8 minutes from Syracuse Hancock International Airport (SYR) — same I-81 exit cluster. Good for layovers, early flights, and post-arrival overnights with a stressed pet who needs space to decompress. Free parking lets you avoid airport pet-carrier handling fees."
-      }
-    ],
+    "longContent": [],
     "internalLinks": [
       {
-        "href": "/hotel-syracuse-ny",
-        "label": "Hotel in Syracuse, NY"
-      },
-      {
         "href": "/cicero-ny-hotels",
-        "label": "Hotels in Cicero, NY"
+        "label": "Staying in Cicero"
       },
       {
-        "href": "/hotels-clay-ny",
-        "label": "Hotels in Clay, NY"
+        "href": "/hotels-near-syracuse-airport",
+        "label": "Syracuse airport guide"
       },
       {
-        "href": "/event-center",
-        "label": "Event Center & Weddings"
-      },
-      {
-        "href": "/micron-crew-long-stay",
-        "label": "Micron Crew Long-Stay"
-      },
-      {
-        "href": "/direct-perks",
-        "label": "Direct Booking Perks"
-      },
-      {
-        "href": "/hotels-liverpool-ny",
-        "label": "Hotels in Liverpool, NY"
+        "href": "/area",
+        "label": "Syracuse area guide"
       }
     ],
-    "reviews": [
-      {
-        "rating": 5,
-        "author": "Business traveler · July 2025",
-        "text": "Suites are enormous, the bed is legitimately comfortable, and breakfast was hot at 6:15 AM when I needed it."
-      }
-    ]
+    "reviews": []
   },
   "clay-ny-hotels": {
     "path": "/hotels-clay-ny",
@@ -1329,20 +1194,6 @@
         "body": "The Town of Clay sits west of Cicero on Route 31, anchored by the planned Micron Technology megafab campus — the largest semiconductor manufacturing investment in U.S. history. The Cicero Grand is the closest full-service all-suite hotel to the Clay megafab site, 7 minutes via Route 31. We host Micron project contractors, vendors, visiting engineers, and trade crews on a routine basis with long-stay rates and direct corporate billing."
       },
       {
-        "h2": "Hotels for Micron Clay megafab work",
-        "body": "Request a quote for your dates and room count. Rates, billing approval, minimum stays and cancellation terms must be confirmed by the hotel.",
-        "list": [
-          "Closest full-service hotel to the Clay Micron site (7 min)",
-          "Suites have a microwave and mini-fridge, not a kitchenette or full kitchen. Check the room description and contact the hotel about your stay requirements.",
-          "Free parking for work trucks, vans, and trailers",
-          "Free hot breakfast 6:30–9:30 AM (early for site call times)",
-          "Long-stay weekly + monthly rates",
-          "Direct corporate billing available",
-          "Weekly housekeeping included",
-          "24-hour fitness and indoor heated pool"
-        ]
-      },
-      {
         "h2": "What else is in Clay, NY",
         "body": "Beyond the Micron site, Clay has the Great Northern Mall area, Route 31 retail corridor (Wegmans, Target, Lowes, Home Depot), and a residential population of about 60,000. The Town of Clay border is a 5-minute drive from The Cicero Grand. Worth knowing:",
         "list": [
@@ -1353,10 +1204,6 @@
           "Liverpool Village · 12 min",
           "Syracuse Hancock Airport · 8 min"
         ]
-      },
-      {
-        "h2": "Why The Cicero Grand beats downtown Syracuse for Clay work",
-        "body": "Request a quote for your dates and room count. Rates, billing approval, minimum stays and cancellation terms must be confirmed by the hotel."
       }
     ],
     "internalLinks": [
@@ -1547,7 +1394,7 @@
       },
       {
         "title": "8 minutes to JMA Wireless and Lockheed Martin",
-        "body": "Request a quote for your dates and room count. Rates, billing approval, minimum stays and cancellation terms must be confirmed by the hotel."
+        "body": "Confirm your worksite entrance and shift time before planning the drive from Cicero. For multiple rooms, call sales at (315) 715-7410 with your dates and crew size."
       },
       {
         "title": "Free parking for the NYS Fair",
@@ -1610,32 +1457,12 @@
         "body": "All-suite rooms with a microwave and mini-fridge. Confirm occupancy and bedding for your selected room before booking; sleeper availability must be confirmed with the hotel."
       },
       {
-        "h2": "Hotels for JMA Wireless and Lockheed Martin corporate visits",
-        "body": "Request a quote for your dates and room count. Rates, billing approval, minimum stays and cancellation terms must be confirmed by the hotel."
-      },
-      {
-        "h2": "Hotels for the NYS Fair and Empower FCU Amphitheater",
-        "body": "Request a quote for your dates and room count. Rates, billing approval, minimum stays and cancellation terms must be confirmed by the hotel.",
-        "list": [
-          "NYS Fairgrounds · 18 min",
-          "Empower FCU Amphitheater (Lakeview) · 18 min",
-          "Onondaga Lake Park (Long Branch entrance) · 10 min",
-          "Onondaga Lake bike/walking loop (7 mi) · 10 min",
-          "Salt Museum at Onondaga Lake · 10 min",
-          "Wegmans Liverpool · 10 min"
-        ]
-      },
-      {
         "h2": "Liverpool Village waterfront and Heid's",
         "body": "Liverpool Village sits on the eastern shore of Onondaga Lake — a small but lively waterfront with restaurants, a marina, and the historic Heid's of Liverpool (a Central New York hot dog institution since 1917). It's a quick 8-minute drive from The Cicero Grand. Worth a sunset stop after Fair, a concert, or a long workday at JMA."
       },
       {
         "h2": "Onondaga Lake Park",
         "body": "Onondaga Lake Park has a 7-mile paved trail loop popular with runners, cyclists, and dog walkers — plus the Salt Museum, a skate park, and several lakefront pavilions. 10 minutes from The Cicero Grand. The trail is leash-friendly for dogs, which pairs well with our pet-friendly suites."
-      },
-      {
-        "h2": "Liverpool hotels vs. The Cicero Grand for families",
-        "body": "Request a quote for your dates and room count. Rates, billing approval, minimum stays and cancellation terms must be confirmed by the hotel."
       }
     ],
     "internalLinks": [
@@ -1735,7 +1562,7 @@
       },
       {
         "q": "Can I get extended-stay rates for a relocation?",
-        "a": "Suites have a microwave and mini-fridge, not a kitchenette or full kitchen. Check the room description and contact the hotel about your stay requirements."
+        "a": "Call sales at (315) 715-7410 with your arrival date and expected length of stay to check availability and request a quote. Ask how changes to your departure date would affect your stay."
       },
       {
         "q": "Is there a business center for evening work?",
@@ -1902,10 +1729,10 @@
   },
   "crouse-hospital": {
     "path": "/hotels-near-crouse-hospital",
-    "title": "Hotel Near Crouse Hospital | Cicero Grand - Syracuse North",
-    "description": "Visiting Crouse Hospital? Stay at Cicero Grand in Cicero, NY, with all-suite rooms, free breakfast and parking. Check dates and direct availability.",
-    "h1": "Hotels Near Crouse Hospital",
-    "subtitle": "15 minutes to Crouse — patient family rates, quiet suites, and free hot breakfast.",
+    "title": "Hotel Near Crouse Hospital, Syracuse NY | Cicero Grand - Syracuse North",
+    "description": "Plan a Crouse Hospital visit from Cicero, about 10 miles away. Find garage directions, hotel parking information and contacts for longer family or nursing stays.",
+    "h1": "Hotel near Crouse Hospital in Syracuse",
+    "subtitle": "About 15 minutes by car from Cicero in light traffic. Allow extra time for parking and check-in.",
     "venue": {
       "name": "Crouse Health",
       "address": "736 Irving Ave, Syracuse, NY 13210",
@@ -1914,103 +1741,69 @@
     },
     "ogImage": "/photos/exterior-entrance.jpg",
     "highlights": [
-      "15 minutes to Crouse Health and Upstate Medical",
-      "Patient family rate — call for a discounted stay",
-      "Weekly rates for traveling nurses and clinicians",
-      "Suites with a microwave and mini-fridge; confirm occupancy",
-      "Free hot breakfast · indoor pool · 24/7 front desk",
-      "Quiet suites for real rest between shifts or visits"
+      "Free parking at the hotel",
+      "24-hour front desk",
+      "Microwave and mini-fridge in each suite",
+      "Hot breakfast and Wi-Fi included"
     ],
-    "intro": "If your trip includes Crouse Hospital, check the appointment location and current visitor arrangements directly with the hospital. Cicero Grand provides an all-suite base in Cicero for overnight or longer visits. If your departure date may change, review your selected rate’s cancellation conditions and ask our team about availability for additional nights.",
+    "intro": "Crouse Hospital is at 736 Irving Avenue, Syracuse, NY 13210, about 10 miles south of Cicero Grand - Syracuse North via I-81. Check your appointment notice for the correct building before leaving the hotel.",
     "why": [
       {
-        "title": "Patient family rate",
-        "body": "We offer a discounted rate for families of Crouse and Upstate patients. Call (315) 715-7410 or email sales@cicerogrand.com to set it up."
+        "title": "Finding the hospital garage",
+        "body": "The Crouse garage is across from the hospital at Irving Avenue and East Adams Street. Use the Irving Avenue entrance for 24-hour access. Hospital parking is separate from hotel parking."
       },
       {
-        "title": "Real suites, not standard rooms",
-        "body": "All-suite rooms with a microwave and mini-fridge. Confirm occupancy and bedding for your selected room before booking; sleeper availability must be confirmed with the hotel."
+        "title": "Planning around a procedure",
+        "body": "If your discharge date is uncertain, check the cancellation terms for your room before booking. Call the front desk as soon as you know you may need another night."
       },
       {
-        "title": "Free breakfast when you need it",
-        "body": "Hot breakfast served from 6:30 AM. Eat before you head to the hospital — no scrambling for coffee at the vending machine."
+        "title": "Between shifts",
+        "body": "For a nursing assignment, have your start and end dates and any gaps between shifts ready when you call. Ask about suite availability for the entire rotation."
       }
     ],
     "nearby": [
-      "Crouse Health — 15 min",
-      "SUNY Upstate Medical University — 15 min",
-      "St. Joseph's Hospital — 15 min",
-      "Syracuse VA Medical Center — 15 min",
-      "Ronald McDonald House CNY — 15 min",
-      "Downtown Syracuse — 13 min"
+      "Upstate University Hospital",
+      "Syracuse VA Medical Center",
+      "Syracuse University"
     ],
     "faqs": [
       {
-        "q": "How far is Crouse Hospital from the Cicero Grand?",
-        "a": "About 15 minutes south via I-81. Straight shot to the University Hill medical campus."
-      },
-      {
-        "q": "Do you offer a patient family rate?",
-        "a": "Yes. Call (315) 715-7410 or email sales@cicerogrand.com to request our patient family rate. We do our best to make hospital stays affordable."
+        "q": "How do I ask about a patient family rate?",
+        "a": "Call sales at (315) 715-7410 with your dates and room count to check availability and terms."
       },
       {
         "q": "Are weekly rates available for traveling nurses?",
-        "a": "Suites have a microwave and mini-fridge, not a kitchenette or full kitchen. Check the room description and contact the hotel about your stay requirements."
+        "a": "Call (315) 715-7410 to request a weekly quote for your assignment. Availability and pricing depend on your dates."
       },
       {
-        "q": "Is there early check-in for a hospital appointment?",
-        "a": "We accommodate early check-ins based on availability. Call ahead and we'll do our best to have your suite ready when you arrive."
+        "q": "Is there a hospital shuttle?",
+        "a": "No. Plan to drive or arrange a ride to the entrance listed on your appointment notice."
       },
       {
-        "q": "Do you have a shuttle to the hospital?",
-        "a": "We don't run a hospital or airport shuttle. Rideshare pickup at the front door runs about $15-20 one-way."
-      },
-      {
-        "q": "Can I bring a pet during a long hospital stay?",
-        "a": "Yes — we're pet-friendly with a one-time fee. Contact the hotel before booking to confirm current pet fees and restrictions."
+        "q": "Can I check in before an appointment?",
+        "a": "Call (315) 752-0150 to ask about early arrival. A room before normal check-in depends on availability."
       }
     ],
     "internalLinks": [
       {
-        "href": "/hotels-near-micron",
-        "label": "Hotels near Micron Megafab"
-      },
-      {
-        "href": "/hotels-near-syracuse-airport",
-        "label": "Hotels near Syracuse airport"
-      },
-      {
         "href": "/hotels-near-upstate-medical",
-        "label": "Hotels near Upstate Medical"
-      },
-      {
-        "href": "/hotels-syracuse-ny",
-        "label": "Hotels in Syracuse, NY"
-      },
-      {
-        "href": "/cicero-ny-hotels",
-        "label": "Hotels in Cicero, NY"
-      },
-      {
-        "href": "/hotels-liverpool-ny",
-        "label": "Hotels in Liverpool, NY"
-      },
-      {
-        "href": "/pet-friendly-hotels-syracuse",
-        "label": "Pet-friendly Syracuse hotels"
+        "label": "Upstate Medical visits"
       },
       {
         "href": "/hotels-near-va-medical-center-syracuse",
-        "label": "Hotels near VA Medical Center"
+        "label": "Syracuse VA visits"
+      },
+      {
+        "href": "/pet-friendly-hotels-syracuse",
+        "label": "Traveling with pets"
+      },
+      {
+        "href": "/area",
+        "label": "Syracuse area guide"
       }
     ],
-    "reviews": [
-      {
-        "rating": 5,
-        "author": "Business traveler · July 2025",
-        "text": "Suites are enormous, the bed is legitimately comfortable, and breakfast was hot at 6:15 AM when I needed it."
-      }
-    ]
+    "reviews": [],
+    "longContent": []
   },
   "st-josephs-hospital": {
     "path": "/hotels-near-st-josephs-hospital-syracuse",
@@ -2067,7 +1860,7 @@
       },
       {
         "q": "Are weekly rates available for extended hospital stays?",
-        "a": "Suites have a microwave and mini-fridge, not a kitchenette or full kitchen. Check the room description and contact the hotel about your stay requirements."
+        "a": "Call sales at (315) 715-7410 with your arrival date and expected length of stay to check availability and request a quote. Ask how changes to your departure date would affect your stay."
       },
       {
         "q": "Is early check-in available for a hospital appointment?",
@@ -2191,7 +1984,7 @@
       },
       {
         "q": "Can I get extended-stay rates for a relocation?",
-        "a": "Suites have a microwave and mini-fridge, not a kitchenette or full kitchen. Check the room description and contact the hotel about your stay requirements."
+        "a": "Call sales at (315) 715-7410 with your arrival date and expected length of stay to check availability and request a quote. Ask how changes to your departure date would affect your stay."
       }
     ],
     "internalLinks": [
@@ -2295,7 +2088,7 @@
       },
       {
         "q": "Do you have suites for multi-week project stays?",
-        "a": "Suites have a microwave and mini-fridge, not a kitchenette or full kitchen. Check the room description and contact the hotel about your stay requirements."
+        "a": "Call sales at (315) 715-7410 with your arrival date and expected length of stay to check availability and request a quote. Ask how changes to your departure date would affect your stay."
       },
       {
         "q": "Is there 24/7 check-in for late arrivals?",
@@ -2496,7 +2289,7 @@
     "faqs": [
       {
         "q": "Do you offer a veteran discount?",
-        "a": "Request a quote for your dates and room count. Rates, billing approval, minimum stays and cancellation terms must be confirmed by the hotel."
+        "a": "Call (315) 752-0150 before booking to check whether a veteran rate applies to your dates and what identification is required."
       },
       {
         "q": "Do you have ADA rooms with roll-in showers?",

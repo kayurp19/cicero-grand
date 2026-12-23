@@ -4,6 +4,8 @@ import fs from "node:fs";
 import path from "node:path";
 import { PAGE_SEO } from "../shared/page-seo";
 import landingData from "../client/src/content/landing-pages.json";
+import { trips } from "../shared/trip-guide";
+import { relatedLinks } from "../shared/related-links";
 import imageManifest from "../shared/image-manifest.json";
 
 // =============================================================================
@@ -364,6 +366,10 @@ export function injectRouteSchema(html: string, route: string): string {
     </head>`);
   }
   if (landing) out = injectLandingContent(out, landing as any);
+  if (route === "/area") {
+    const guide = trips.map(({topic, links}) => `<h2>${topic}</h2><ul>${links.map(([href,label]) => `<li><a href="${href}">${label}</a></li>`).join("")}</ul>`).join("");
+    out = out.replace('<div id="root"></div>', `<div id="root"><main><h1>Syracuse area guide</h1>${guide}<h2 id="oneida-lake">Oneida Lake</h2><p>Plan a fishing or boating trip from Brewerton.</p></main></div>`);
+  }
   return out;
 }
 
@@ -380,7 +386,7 @@ function injectLandingContent(html: string, page: any): string {
   const faqs = Array.isArray(page.faqs) ? page.faqs : [];
   const faqHtml = faqs.map((f: any) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join("");
   const links = Array.isArray(page.internalLinks)
-    ? `<ul>${page.internalLinks.map((l: any) => `<li><a href="${esc(l.href)}">${esc(l.label)}</a></li>`).join("")}</ul>` : "";
+    ? `<ul>${relatedLinks(page.internalLinks, page.path).map(l => `<li><a href="${esc(l.href)}">${esc(l.label)}</a></li>`).join("")}</ul>` : "";
   const body = `<main id="ssr-landing"><h1>${esc(page.h1)}</h1><p>${esc(page.subtitle)}</p>${list(page.highlights)}<p>${esc(page.intro)}</p>${why}${page.nearby?.length ? `<h2>Nearby</h2>${list(page.nearby)}` : ""}${faqs.length ? `<h2>Frequently asked questions</h2>${faqHtml}` : ""}${links}<p><a href="/rooms">See suites and book direct</a> or call <a href="tel:+13157520150">(315) 752-0150</a>.</p></main>`;
   const schema: object[] = [{
     "@context": "https://schema.org",

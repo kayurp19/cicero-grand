@@ -5,6 +5,7 @@ import { Reveal } from '../components/Reveal';
 import { useContent } from '../lib/content';
 import { useSeo, SITE } from '../hooks/useSeo';
 import areaSeed from '../content/area.json';
+import { trips } from '@shared/trip-guide';
 
 function slugify(s: string) {
   return s
@@ -26,16 +27,10 @@ export default function Area() {
     jsonLd: [
       {
         '@context': 'https://schema.org',
-        '@type': 'TouristAttraction',
+        '@type': 'CollectionPage',
         name: 'Syracuse, NY — Visitor & Area Guide',
         description: area.seoBlurb || area.intro,
         url: `${SITE.url}/area`,
-        address: {
-          '@type': 'PostalAddress',
-          addressLocality: 'Syracuse',
-          addressRegion: 'NY',
-          addressCountry: 'US',
-        },
       },
       {
         '@context': 'https://schema.org',
@@ -72,11 +67,18 @@ export default function Area() {
         image="/photos/area/onondaga-lake.jpg"
         title={
           <>
-            The middle <em className="italic font-light">of</em> everywhere.
+            Syracuse <em className="italic font-light">area guide</em>
           </>
         }
         intro={area.intro}
       />
+
+      <nav aria-label="Plan your trip" className="max-w-[1400px] mx-auto px-5 lg:px-10 pt-14 grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        {trips.map(({topic, links}) => <div key={topic}>
+          <h2 className="font-display text-2xl mb-3">{topic}</h2>
+          {links.map(([href, label]) => <a key={href} href={href} className="block py-2 text-sm underline underline-offset-4 hover:text-primary">{label}</a>)}
+        </div>)}
+      </nav>
 
       {/* Featured attractions — photo grid */}
       {area.featured && area.featured.length > 0 && (
@@ -102,7 +104,7 @@ export default function Area() {
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-6">
               {(area.featured as any[]).map((f, i) => (
                 <Reveal key={f.name} delay={i * 40}>
-                  <article className="group relative aspect-[4/5] rounded-2xl overflow-hidden bg-muted">
+                  <article id={f.name === 'Oneida Lake' ? 'oneida-lake' : undefined} className="scroll-mt-32 group relative aspect-[4/5] rounded-2xl overflow-hidden bg-muted">
                     {f.image ? <img
                       src={f.image}
                       alt={f.name}

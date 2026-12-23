@@ -2,6 +2,16 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import fs from 'node:fs';
 import { relatedLinks } from '../shared/related-links';
+import { hasTripDistance, trips } from '../shared/trip-guide';
+
+test('route descriptions cannot be rendered as mileage', () => {
+  assert(!hasTripDistance(pages['clay-ny-hotels'].venue));
+  assert(!hasTripDistance(pages['pet-friendly-syracuse'].venue));
+  assert(!hasTripDistance({drive:'0 minutes', miles:'10 mi'}));
+  assert(hasTripDistance(pages['destiny-usa'].venue));
+  const html = injectRouteSchema(fs.readFileSync('client/index.html','utf8'), '/area');
+  for (const group of trips) for (const [href] of group.links) assert(html.includes(`href="${href}"`));
+});
 import { localDate, nextDate, validStay } from '../shared/booking-dates';
 import { injectRouteSchema } from '../server/static';
 import { PAGE_SEO } from '../shared/page-seo';

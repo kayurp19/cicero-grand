@@ -35,7 +35,7 @@ export const PAGE_SEO: Record<string, { title: string; description: string }> = 
   },
   "/area": {
     title: "Syracuse Area & Trip Planning Guide | Cicero Grand - Syracuse North",
-    description: "Plan your visit from Cicero Grand in Cicero, NY. Explore Syracuse-area destinations and check current routes, opening hours and visitor arrangements.",
+    description: "Plan trips from Cicero to Destiny USA, Oneida Lake, Syracuse University, Micron and local hospitals. Find drive times, dining and airport information.",
   },
   "/direct-perks": {
     title: "Direct Booking Perks · Upgrades & Late Checkout · Cicero Grand - Syracuse North",
