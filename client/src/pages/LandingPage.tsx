@@ -89,7 +89,7 @@ export default function LandingPage({ slug }: LandingPageProps) {
           </>
         }
         intro={data.subtitle}
-        compactTitle={slug === 'syracuse-airport'}
+        compactTitle={['syracuse-airport', 'syracuse-hotels', 'syracuse-hotel'].includes(slug)}
         actions={slug === 'syracuse-hotels' ? <>
           <a href={SITE.bookingUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-full bg-white text-black px-5 h-11 text-sm font-medium" data-testid="hero-book">
             Check dates & book <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
@@ -102,9 +102,12 @@ export default function LandingPage({ slug }: LandingPageProps) {
             Check dates <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
           </a>
           <Link href="/rooms" className="inline-flex items-center h-11 text-white underline underline-offset-4">Compare suites</Link>
-        </> : slug === 'syracuse-hotel' ?
+        </> : slug === 'syracuse-hotel' ? <>
+          <a href="https://www.google.com/maps/dir/?api=1&origin=5875+Carmenica+Drive%2C+Cicero%2C+NY+13039&destination=Clinton+Square%2C+Syracuse%2C+NY&travelmode=driving" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-full border border-white/60 text-white px-5 h-11 text-sm font-medium">
+            Directions to Clinton Square <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+          </a>
           <Link href="/hotels-syracuse-ny" className="inline-flex items-center gap-2 rounded-full bg-white text-black px-5 h-11 text-sm font-medium">Explore the hotel and suites</Link>
-          : undefined}
+        </> : undefined}
       />
 
       {/* Quick facts strip */}
@@ -152,6 +155,11 @@ export default function LandingPage({ slug }: LandingPageProps) {
                 <p className="text-lg lg:text-xl leading-relaxed text-foreground/85 max-w-prose">
                   {data.intro}
                 </p>
+                {slug === 'syracuse-hotels' && (
+                  <Link href="/rooms" className="mt-5 inline-flex items-center min-h-11 font-medium underline underline-offset-4">
+                    Compare suite photos, beds and occupancy
+                  </Link>
+                )}
               </Reveal>
 
               <Reveal>
@@ -220,10 +228,10 @@ export default function LandingPage({ slug }: LandingPageProps) {
         <div className="max-w-[1400px] mx-auto px-5 lg:px-10">
           <Reveal>
             <span className="text-xs uppercase tracking-[0.2em] text-muted-foreground">
-              Why The Cicero Grand
+              {slug === 'syracuse-hotel' ? 'From Cicero Grand - Syracuse North' : 'Why The Cicero Grand'}
             </span>
             <h2 className="font-display text-[clamp(2rem,5vw,3.6rem)] leading-[1.05] tracking-tight mt-3 max-w-3xl text-balance">
-              A comfortable base for your stay.
+              {slug === 'syracuse-hotel' ? 'Plan your arrival.' : 'A comfortable base for your stay.'}
             </h2>
           </Reveal>
 

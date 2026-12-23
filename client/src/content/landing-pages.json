@@ -860,10 +860,10 @@
   },
   "syracuse-hotels": {
     "path": "/hotels-syracuse-ny",
-    "title": "Hotels in Syracuse, NY | All-Suite Stays at Cicero Grand - Syracuse North",
-    "description": "All-suite hotel in Syracuse North, off I-81 Exit 98. About 8 minutes to the airport and 13 to downtown Syracuse. Free breakfast and parking. Book direct.",
-    "h1": "All-suite Syracuse, NY hotel in Syracuse North",
-    "subtitle": "65 suites off I-81 Exit 98 in Cicero, about 13 minutes to downtown Syracuse and 8 to the airport. Book a suite, or request a corporate, long-stay or group rate.",
+    "title": "Hotel Suites Near Syracuse, NY | Cicero Grand - Syracuse North",
+    "description": "Compare king and two-queen suites in Cicero, NY, about 13 minutes from downtown Syracuse. Enjoy free hot breakfast, free parking and an indoor pool.",
+    "h1": "Hotel suites near Syracuse, NY",
+    "subtitle": "Choose a king or two-queen suite in Cicero, about 13 minutes from downtown Syracuse. Free hot breakfast, free parking and an indoor pool are included.",
     "venue": {
       "name": "Syracuse North",
       "address": "5875 Carmenica Drive, Cicero, NY 13039",
@@ -879,11 +879,11 @@
       "Free hot breakfast, parking and Wi-Fi",
       "Indoor pool and fitness center, off I-81 Exit 98"
     ],
-    "intro": "The Cicero Grand is a 65-suite hotel in Syracuse North, off I-81 Exit 98 in Cicero. Downtown Syracuse is about 10.8 miles away (roughly 13 minutes), Syracuse Hancock International Airport about 5.9 miles (roughly 8 minutes), and Destiny USA about 9.4 miles. Every suite has a microwave and mini-fridge, and every stay includes free hot breakfast, parking and Wi-Fi. Book a suite online in a few taps, or send us your dates for a corporate, long-stay or group rate.",
+    "intro": "Traveling with family? A Two Queen Suite sleeps up to six. For up to four guests, choose a King Suite or Executive King Suite. The King Jacuzzi Suite is for two. All 65 suites have a microwave and mini-fridge, and you can compare room photos and layouts before you book.",
     "why": [
       {
-        "title": "Every room is a suite",
-        "body": "Choose a king or two-queen suite with room to spread out after a long shift. Every suite has a microwave and mini-fridge, not a kitchenette."
+        "title": "Choose the right beds",
+        "body": "For two separate beds, look for a Two Queen Suite. If you need a roll-in shower, select the ADA King Suite with Roll-In Shower when checking availability."
       },
       {
         "title": "Easy to reach Syracuse",
@@ -918,6 +918,10 @@
       {
         "q": "Where is Cicero Grand?",
         "a": "The Cicero Grand is at 5875 Carmenica Drive, Cicero, NY 13039, in Syracuse North off I-81 Exit 98."
+      },
+      {
+        "q": "Which suite can accommodate a family of five or six?",
+        "a": "The Two Queen Suite and Executive Two Queen Suite each sleep up to six people. Enter everyone in your party when checking dates so you see the available options for your group."
       },
       {
         "q": "How far is Cicero Grand from downtown Syracuse?",
@@ -971,7 +975,7 @@
       },
       {
         "href": "/hotel-syracuse-ny",
-        "label": "Plan a Syracuse campus, hospital or event visit"
+        "label": "Cicero to Syracuse: drive times and parking"
       }
     ],
     "reviews": []
@@ -1395,10 +1399,10 @@
   },
   "syracuse-hotel": {
     "path": "/hotel-syracuse-ny",
-    "title": "Syracuse Visitor Guide from Cicero | Cicero Grand - Syracuse North",
-    "description": "Plan a campus visit, hospital appointment or event in Syracuse from Cicero. Find destination guides and practical tips for getting there and parking.",
-    "h1": "Plan your Syracuse visit",
-    "subtitle": "Campus visits, medical appointments, airport arrivals and event nights: plan your route from our all-suite hotel in Cicero.",
+    "title": "Cicero to Syracuse: Drive Times | Cicero Grand - Syracuse North",
+    "description": "Plan the drive from Cicero to downtown Syracuse, Destiny USA or Hancock Airport. Check distances, campus parking and hospital drop-off tips before you leave.",
+    "h1": "Driving from Cicero to Syracuse",
+    "subtitle": "Downtown Syracuse is about 10.8 miles south of the hotel. Allow about 13 minutes to Clinton Square in typical traffic, plus time to park.",
     "venue": {
       "name": "Syracuse, NY",
       "address": "5875 Carmenica Drive, Cicero, NY 13039",
@@ -1407,13 +1411,11 @@
     },
     "ogImage": "/photos/exterior-1.jpg",
     "highlights": [
-      "A Cicero base for visits to the Syracuse area",
-      "Microwave and mini-fridge in your suite",
-      "Free breakfast, Wi-Fi and hotel parking",
-      "24-hour front desk",
-      "Live availability and rate terms in the booking engine"
+      "Clinton Square: 10.8 miles, about 13 minutes",
+      "Destiny USA: 9.4 miles, about 11 minutes",
+      "Syracuse Hancock International Airport: 5.9 miles, about 8 minutes"
     ],
-    "intro": "Start with the reason for your Syracuse trip. Cicero Grand is at 5875 Carmenica Drive in Cicero, not downtown or on a university campus. Match your room dates to your appointment, flight or event, then check the route and parking arrangements at your destination. Our hotel includes free hot breakfast, Wi-Fi and hotel parking.",
+    "intro": "Start at 5875 Carmenica Drive in Cicero, just off I-81 Exit 98. For downtown Syracuse, head south on I-81. The estimates below are driving times from the hotel. Check live directions before leaving, especially in snow or on game days.",
     "why": [
       {
         "title": "Campus and event visits",
@@ -1424,8 +1426,8 @@
         "body": "Confirm the campus, building and appointment time directly with the medical provider. If your return date could change, compare cancellation terms before choosing your room rate."
       },
       {
-        "title": "Airport arrivals",
-        "body": "Arrange transportation between the hotel and Syracuse Hancock International Airport. Do not assume an airport shuttle or extended parking is included; ask the hotel about your needs before booking."
+        "title": "Airport departures",
+        "body": "The drive estimate ends at the airport, not at your gate. Allow time for rental returns, parking and security. The hotel does not run an airport shuttle."
       }
     ],
     "nearby": [
@@ -1446,30 +1448,26 @@
         "a": "Use the related destination guides below, then confirm appointment, visitor and parking instructions with the institution you are visiting."
       },
       {
-        "q": "Is airport transportation included?",
-        "a": "Do not assume transportation or extended parking is included. Contact the hotel to confirm your arrangements before arrival."
+        "q": "Does hotel parking cover my destination as well?",
+        "a": "No. Parking is free at the hotel during your stay. Check your destination’s parking fees and access rules separately."
       },
       {
-        "q": "Can my whole party use one suite?",
-        "a": "Check occupancy for the selected room in the booking engine and confirm bedding with the hotel. Sleeper availability must be confirmed rather than assumed."
-      },
-      {
-        "q": "Are pets welcome?",
-        "a": "Pet-friendly room options are available. Contact the hotel before booking to confirm current pet fees, restrictions and room availability."
+        "q": "Is there a shuttle to Syracuse Hancock International Airport?",
+        "a": "No. Arrange your own transportation to and from the airport. Contact the hotel before making plans to leave a vehicle after checkout."
       }
     ],
     "longContent": [
       {
-        "h2": "Match the room to your party",
-        "body": "Suites include a microwave and mini-fridge, not a kitchenette or full kitchen. Confirm the selected room’s occupancy and bedding before booking; do not assume a sleeper sofa is available."
+        "h2": "Downtown Syracuse and Clinton Square",
+        "body": "For a downtown event, enter the garage or parking lot in your navigation app rather than the venue’s front door. If you are meeting someone in Clinton Square, agree on a specific corner before you leave."
       },
       {
-        "h2": "Build flexibility into your stay",
-        "body": "Enter the dates and occupancy you actually need. Review the total price, payment rules and cancellation deadline for your selected room and rate. If several people are traveling together or your dates may change, contact our team before confirming."
+        "h2": "Syracuse University and the JMA Wireless Dome",
+        "body": "Check your parking pass for the lot name and your ticket for the entrance. Route to the lot first. If your pass includes a shuttle, check the pickup point and return schedule before the game."
       },
       {
-        "h2": "Working in the Syracuse area",
-        "body": "For a project assignment, confirm the exact worksite with your employer. Our Micron crew page explains how to request an extended-stay quote; other local business guides are linked below. Corporate billing and room blocks require individual confirmation."
+        "h2": "Hospital entrances and drop-offs",
+        "body": "For Upstate, Crouse, the VA or St. Joseph’s, use the building and entrance on your appointment instructions. If you are dropping someone off, save the entrance location before moving the car to visitor parking."
       }
     ],
     "internalLinks": [

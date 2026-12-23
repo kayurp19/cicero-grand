@@ -102,7 +102,7 @@ const corporateSchema = [
 const ROUTE_SCHEMA: Record<string, { title: string; description: string; schema: object[] }> = {
   "/": {
     title: "Syracuse, NY All-Suite Hotel | Cicero Grand - Syracuse North",
-    description: "All-suite hotel in Syracuse North at I-81 Exit 98 in Cicero, NY, 13 minutes to downtown Syracuse. Free hot breakfast, indoor pool, free parking, 100% smoke free. Book direct.",
+    description: "Stay in a smoke-free suite in Cicero, NY, about 13 minutes from downtown Syracuse via I-81. Enjoy free hot breakfast, free parking and an indoor pool.",
     schema: [],
   },
   "/rooms": {
@@ -209,8 +209,8 @@ const ROUTE_SCHEMA: Record<string, { title: string; description: string; schema:
     schema: [],
   },
   "/hotels-syracuse-ny": {
-    title: "Hotels in Syracuse NY · The Cicero Grand · All-Suite",
-    description: "Looking for hotels in Syracuse, NY? The Cicero Grand is an all-suite hotel just outside the city — minutes from Micron, Destiny USA, the Dome, and the airport. Free breakfast, indoor pool, free parking.",
+    title: "Hotel Suites Near Syracuse, NY | Cicero Grand - Syracuse North",
+    description: "Compare king and two-queen suites in Cicero, NY, about 13 minutes from downtown Syracuse. Enjoy free hot breakfast, free parking and an indoor pool.",
     schema: [],
   },
   "/cicero-ny-hotels": {
@@ -229,8 +229,8 @@ const ROUTE_SCHEMA: Record<string, { title: string; description: string; schema:
     schema: [],
   },
   "/hotel-syracuse-ny": {
-    title: "Hotel in Syracuse, NY · The Cicero Grand · All-Suite, Free Parking & Breakfast",
-    description: "The Cicero Grand is the top-rated all-suite hotel near Syracuse, NY — 15 min from downtown, 16 min from Syracuse University & JMA Dome, 6 min from Micron's Clay megafab. Free parking, free hot breakfast, pet-friendly. Explore our direct-booking perks.",
+    title: "Cicero to Syracuse: Drive Times | Cicero Grand - Syracuse North",
+    description: "Plan the drive from Cicero to downtown Syracuse, Destiny USA or Hancock Airport. Check distances, campus parking and hospital drop-off tips before you leave.",
     schema: [],
   },
   "/hotels-liverpool-ny": {

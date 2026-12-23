@@ -38,7 +38,7 @@ export default function Home() {
   useSeo({
     title: 'Syracuse, NY All-Suite Hotel | Cicero Grand - Syracuse North',
     description:
-      'All-suite hotel in Syracuse North at I-81 Exit 98 in Cicero, NY, 13 minutes to downtown Syracuse. Free hot breakfast, indoor pool, free parking, 100% smoke free. Book direct.',
+      'Stay in a smoke-free suite in Cicero, NY, about 13 minutes from downtown Syracuse via I-81. Enjoy free hot breakfast, free parking and an indoor pool.',
     canonicalPath: '/',
     ogImage: '/photos/exterior-entrance.jpg',
     jsonLd: [

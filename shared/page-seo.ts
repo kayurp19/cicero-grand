@@ -43,7 +43,7 @@ export const PAGE_SEO: Record<string, { title: string; description: string }> = 
   },
   "/": {
     title: "Syracuse, NY All-Suite Hotel | Cicero Grand - Syracuse North",
-    description: "All-suite hotel in Syracuse North at I-81 Exit 98 in Cicero, NY, 13 minutes to downtown Syracuse. Free hot breakfast, indoor pool, free parking, 100% smoke free. Book direct.",
+    description: "Stay in a smoke-free suite in Cicero, NY, about 13 minutes from downtown Syracuse via I-81. Enjoy free hot breakfast, free parking and an indoor pool.",
   },
   "/rooms": {
     title: "Hotel Suites in Cicero, NY | Cicero Grand - Syracuse North",
@@ -74,12 +74,12 @@ export const PAGE_SEO: Record<string, { title: string; description: string }> = 
     description: "See real photos of Cicero Grand's ballroom, suites, lobby, indoor pool and breakfast spaces in Cicero, NY. Explore the gallery and plan your visit.",
   },
   "/hotels-syracuse-ny": {
-    title: "Hotels in Syracuse, NY | All-Suite Stays at Cicero Grand - Syracuse North",
-    description: "All-suite hotel in Syracuse North, off I-81 Exit 98. About 8 minutes to the airport and 13 to downtown Syracuse. Free breakfast and parking. Book direct.",
+    title: "Hotel Suites Near Syracuse, NY | Cicero Grand - Syracuse North",
+    description: "Compare king and two-queen suites in Cicero, NY, about 13 minutes from downtown Syracuse. Enjoy free hot breakfast, free parking and an indoor pool.",
   },
   "/hotel-syracuse-ny": {
-    title: "Syracuse Visitor Guide from Cicero | Cicero Grand - Syracuse North",
-    description: "Plan a campus visit, hospital appointment or event in Syracuse from Cicero. Find destination guides and practical tips for getting there and parking.",
+    title: "Cicero to Syracuse: Drive Times | Cicero Grand - Syracuse North",
+    description: "Plan the drive from Cicero to downtown Syracuse, Destiny USA or Hancock Airport. Check distances, campus parking and hospital drop-off tips before you leave.",
   },
   "/micron-crew-long-stay": {
     title: "Micron Crew & Extended-Stay Hotel | Cicero Grand - Syracuse North",
