@@ -156,4 +156,18 @@ app.use((req, res, next) => {
       log(`serving on port ${port}`);
     },
   );
+
+  // Railway sends SIGTERM to the old version once a new one is healthy. Finish
+  // open requests and exit 0, otherwise it reports the old version as crashed.
+  let stopping = false;
+  const shutdown = () => {
+    if (stopping) return;
+    stopping = true;
+    log("shutting down");
+    httpServer.close(() => process.exit(0));
+    httpServer.closeIdleConnections();
+    setTimeout(() => process.exit(0), 2000).unref();
+  };
+  process.on("SIGTERM", shutdown);
+  process.on("SIGINT", shutdown);
 })();
