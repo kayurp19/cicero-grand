@@ -121,10 +121,10 @@ export default function LandingPage({ slug }: LandingPageProps) {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
             <div className="bg-card border border-card-border rounded-2xl p-5">
               <div className="text-xs uppercase tracking-[0.16em] text-muted-foreground mb-1">
-                {slug === 'syracuse-hotels' ? 'To Micron, Clay' : correctedAdPage ? 'Location' : 'Drive time'}
+                {slug === 'syracuse-hotels' ? 'To downtown Syracuse' : correctedAdPage ? 'Location' : 'Drive time'}
               </div>
               <div className="font-display text-3xl tracking-tight tabular-nums">
-                {slug === 'syracuse-hotels' ? '3.1 mi' : correctedAdPage ? 'Cicero, NY' : data.venue.drive}
+                {slug === 'syracuse-hotels' ? '~13 min' : correctedAdPage ? 'Cicero, NY' : data.venue.drive}
               </div>
             </div>
             <div className="bg-card border border-card-border rounded-2xl p-5">

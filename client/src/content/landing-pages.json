@@ -826,10 +826,10 @@
   },
   "syracuse-hotels": {
     "path": "/hotels-syracuse-ny",
-    "title": "Hotel Suites Near Syracuse, NY | Cicero Grand - Syracuse North",
-    "description": "Compare king and two-queen suites in Cicero, NY, about 13 minutes from downtown Syracuse. Enjoy free hot breakfast, free parking and an indoor pool.",
-    "h1": "Hotel suites near Syracuse, NY",
-    "subtitle": "Choose a king or two-queen suite in Cicero, about 13 minutes from downtown Syracuse. Free hot breakfast, free parking and an indoor pool are included.",
+    "title": "Hotels near Syracuse, NY | Cicero Grand - Syracuse North",
+    "description": "All-suite hotel 13 minutes from downtown Syracuse, NY and 8 from the airport. Free hot breakfast, free parking and an indoor pool. Check rates and book direct.",
+    "h1": "Hotels in the Syracuse, NY area",
+    "subtitle": "Every room is a suite at Cicero Grand. Downtown Syracuse is about 13 minutes away on I-81, and breakfast, parking and Wi-Fi are free.",
     "venue": {
       "name": "Syracuse North",
       "address": "5875 Carmenica Drive, Cicero, NY 13039",
@@ -838,49 +838,61 @@
     },
     "ogImage": "/photos/king-suite.jpg",
     "highlights": [
-      "65 suites, each with a microwave and mini-fridge",
-      "About 10.8 miles (roughly 13 minutes) to downtown Syracuse",
-      "About 5.9 miles (roughly 8 minutes) to Syracuse Hancock International Airport",
-      "Separate event center for weddings, meetings and team events",
-      "Free hot breakfast, parking and Wi-Fi",
-      "Indoor pool and fitness center, off I-81 Exit 98"
+      "About 13 minutes to downtown Syracuse (10.8 miles)",
+      "About 8 minutes to Syracuse Hancock International Airport (5.9 miles)",
+      "About 11 minutes to Destiny USA (9.4 miles)",
+      "Free hot breakfast, parking and Wi-Fi with every stay",
+      "Indoor pool, fitness center and 24-hour front desk",
+      "65 suites, 100% smoke free, each with a microwave and mini-fridge"
     ],
-    "intro": "Traveling with family? A Two Queen Suite sleeps up to six. For up to four guests, choose a King Suite or Executive King Suite. The King Jacuzzi Suite is for two. All 65 suites have a microwave and mini-fridge, and you can compare room photos and layouts before you book.",
+    "intro": "Looking at hotels in Syracuse? Cicero Grand sits just north of the city off I-81 Exit 98, close to the airport and a direct drive to downtown, Destiny USA and Syracuse University. Every room is a suite with its own living area, microwave and mini-fridge. King suites suit couples and work trips, and a Two Queen Suite sleeps up to six.",
     "why": [
       {
-        "title": "Choose the right beds",
-        "body": "For two separate beds, look for a Two Queen Suite. If you need a roll-in shower, select the ADA King Suite with Roll-In Shower when checking availability."
+        "title": "Easy to reach Syracuse",
+        "body": "Take I-81 south from Exit 98. Downtown Syracuse is about 10.8 miles (roughly 13 minutes) and Syracuse Airport about 5.9 miles (roughly 8 minutes)."
       },
       {
-        "title": "Easy to reach Syracuse",
-        "body": "Off I-81 Exit 98. Syracuse Airport is about 5.9 miles (roughly 8 minutes) and downtown Syracuse about 10.8 miles (roughly 13 minutes)."
+        "title": "More room for the stay",
+        "body": "Every room is a suite with a separate living area, so there is space to work, unwind or let the kids settle in."
       },
       {
         "title": "Breakfast and parking included",
         "body": "Free hot breakfast, free parking and free Wi-Fi come with every stay, plus an indoor pool and fitness center."
       },
       {
-        "title": "Group room blocks",
-        "body": "Hold a block of suites for a crew rotation, a team, a wedding or an event at our separate event center."
+        "title": "Choose the right beds",
+        "body": "For two separate beds, look for a Two Queen Suite. If you need a roll-in shower, select the ADA King Suite with Roll-In Shower when checking availability."
       },
       {
-        "title": "Built for crews and longer stays",
-        "body": "Ask about weekly and monthly stays, multiple rooms for a project crew, and billing set up with your quote."
+        "title": "Game days and campus visits",
+        "body": "Stay north of the city for Syracuse University visits and events at the JMA Wireless Dome. Check event parking before you leave the hotel."
       },
       {
-        "title": "Close to Micron in Clay",
-        "body": "The Micron site at 5171 Route 31 is about 3.1 miles away, roughly 7 minutes in typical traffic. Use the gate or meeting point your employer gives you."
+        "title": "Groups, teams and work crews",
+        "body": "Hold a block of suites for a team, wedding, event or project crew. Ask about weekly stays and company billing with your quote."
       }
     ],
     "nearby": [
+      "Downtown Syracuse (Clinton Square): about 10.8 miles, ~13 minutes",
       "Syracuse Hancock International Airport: about 5.9 miles, ~8 minutes",
       "Destiny USA: about 9.4 miles, ~11 minutes",
-      "Downtown Syracuse (Clinton Square): about 10.8 miles, ~13 minutes",
       "Syracuse University and JMA Wireless Dome",
       "NYS Fairgrounds",
       "Micron site, 5171 Route 31, Clay: about 3.1 miles, ~7 minutes"
     ],
     "faqs": [
+      {
+        "q": "How far is Cicero Grand from downtown Syracuse?",
+        "a": "Downtown Syracuse (Clinton Square) is about 10.8 miles south on I-81, roughly 13 minutes in typical traffic. Syracuse Hancock International Airport is about 5.9 miles, roughly 8 minutes. Guests arrange their own ride; there is no airport shuttle."
+      },
+      {
+        "q": "What is included with my stay?",
+        "a": "Free hot breakfast, parking and Wi-Fi, with access to the indoor pool and fitness center."
+      },
+      {
+        "q": "Is Cicero Grand close to Syracuse Airport?",
+        "a": "Yes. Syracuse Hancock International Airport is about 5.9 miles away, roughly 8 minutes in typical traffic. The front desk is staffed 24 hours for late arrivals. There is no airport shuttle."
+      },
       {
         "q": "Where is Cicero Grand?",
         "a": "The Cicero Grand is at 5875 Carmenica Drive, Cicero, NY 13039, in Syracuse North off I-81 Exit 98."
@@ -890,28 +902,20 @@
         "a": "The Two Queen Suite and Executive Two Queen Suite each sleep up to six people. Enter everyone in your party when checking dates so you see the available options for your group."
       },
       {
-        "q": "How far is Cicero Grand from downtown Syracuse?",
-        "a": "Downtown Syracuse (Clinton Square) is about 10.8 miles south on I-81, roughly 13 minutes in typical traffic. Syracuse Hancock International Airport is about 5.9 miles, roughly 8 minutes. Guests arrange their own ride; there is no airport shuttle."
-      },
-      {
-        "q": "Do you offer rates for project crews and longer stays?",
-        "a": "Yes. Send your company name, number of rooms, start date and expected length of stay through the rate request form, or call sales at (315) 715-7410. We will reply with availability and a quote."
+        "q": "Are pets welcome?",
+        "a": "Cicero Grand is pet-friendly. Contact the hotel before booking to confirm current fees, restrictions and availability."
       },
       {
         "q": "Can I book a group room block?",
         "a": "Yes. Request a block of suites for a crew, team, wedding or event. Rates, deposits and cancellation terms are confirmed in your quote; a request does not hold rooms until it is confirmed."
       },
       {
-        "q": "What is included with my stay?",
-        "a": "Free hot breakfast, parking and Wi-Fi, with access to the indoor pool and fitness center."
+        "q": "Do you offer rates for project crews and longer stays?",
+        "a": "Yes. Send your company name, number of rooms, start date and expected length of stay through the rate request form, or call sales at (315) 715-7410. We will reply with availability and a quote."
       },
       {
         "q": "Do the suites have kitchenettes?",
         "a": "No. Suites include a microwave and mini-fridge, not a kitchenette or full kitchen."
-      },
-      {
-        "q": "Are pets welcome?",
-        "a": "Cicero Grand is pet-friendly. Contact the hotel before booking to confirm current fees, restrictions and availability."
       },
       {
         "q": "How far is Cicero Grand from Micron in Clay?",
@@ -924,24 +928,28 @@
         "label": "Suites and rooms"
       },
       {
-        "href": "/micron-crew-long-stay",
-        "label": "Micron crew long stays"
+        "href": "/hotels-near-syracuse-airport",
+        "label": "Hotel near Syracuse Airport"
       },
       {
-        "href": "/hotels-near-micron",
-        "label": "Hotel near Micron"
+        "href": "/hotels-near-destiny-usa",
+        "label": "Hotel near Destiny USA"
+      },
+      {
+        "href": "/hotels-near-syracuse-university",
+        "label": "Hotel near Syracuse University"
+      },
+      {
+        "href": "/hotel-syracuse-ny",
+        "label": "Cicero to Syracuse: drive times and parking"
       },
       {
         "href": "/corporate",
         "label": "Corporate rates"
       },
       {
-        "href": "/hotels-near-syracuse-airport",
-        "label": "Hotel near Syracuse Airport"
-      },
-      {
-        "href": "/hotel-syracuse-ny",
-        "label": "Cicero to Syracuse: drive times and parking"
+        "href": "/hotels-near-micron",
+        "label": "Hotel near Micron"
       }
     ],
     "reviews": []
