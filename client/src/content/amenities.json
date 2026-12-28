@@ -79,6 +79,10 @@
           "description": "Cars, trucks, RVs, motorcoaches, boat trailers."
         },
         {
+          "name": "On-site EV charging",
+          "description": "Charge your electric vehicle in the hotel parking lot. Ask the front desk for charger locations and current availability."
+        },
+        {
           "name": "24-hour business center",
           "description": "Print, copy, fax, scan."
         },

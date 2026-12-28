@@ -6,8 +6,8 @@ export const PAGE_SEO: Record<string, { title: string; description: string }> = 
     description: "Explore lodging for corporate teams and extended stays in Cicero, NY. Contact hotel sales about group room blocks and direct billing.",
   },
   "/amenities": {
-    title: "Hotel Amenities | Cicero Grand - Syracuse North",
-    description: "Explore hotel amenities in Cicero, NY, including free hot breakfast, an indoor pool, a fitness center and parking for guests.",
+    title: "Hotel Amenities & EV Charging | Cicero Grand - Syracuse North",
+    description: "Stay at a hotel with on-site EV charging in Cicero, NY, off I-81 Exit 98 near Syracuse. Enjoy free parking, hot breakfast, an indoor pool and a fitness center.",
   },
   "/offers": {
     title: "Hotel Offers | Cicero Grand - Syracuse North",

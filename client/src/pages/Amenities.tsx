@@ -23,14 +23,14 @@ export default function Amenities() {
         eyebrow="Amenities"
         image="/photos/pool.jpg"
         title={<>Everything you'd <em className="italic font-light">expect</em>. Nothing you wouldn't.</>}
-        intro="A short list of things we got right — so the only thing you have to think about is when to come back."
+        intro="Just off I-81 at Exit 98 in Cicero, NY, our hotel offers on-site EV charging, an indoor pool and free hot breakfast."
       />
 
       <section className="bg-background py-24 lg:py-32">
         <div className="max-w-[1400px] mx-auto px-5 lg:px-10">
           {amenities.categories.map((cat, ci) => (
             <Reveal key={cat.title} delay={ci * 80}>
-              <div className="grid grid-cols-12 gap-8 lg:gap-12 py-14 lg:py-20 border-t border-border first:border-t-0">
+              <div className="grid grid-cols-12 gap-y-8 sm:gap-8 lg:gap-12 py-14 lg:py-20 border-t border-border first:border-t-0">
                 <div className="col-span-12 lg:col-span-4">
                   <span className="text-xs uppercase tracking-[0.2em] text-muted-foreground tabular-nums">
                     {String(ci + 1).padStart(2, '0')} ·  Group

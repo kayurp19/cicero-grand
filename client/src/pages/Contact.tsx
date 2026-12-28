@@ -188,7 +188,7 @@ export default function Contact() {
 
       <section className="bg-background py-24 lg:py-32">
         <div className="max-w-[1400px] mx-auto px-5 lg:px-10">
-          <div className="grid grid-cols-12 gap-8 lg:gap-12">
+          <div className="grid grid-cols-12 gap-y-8 sm:gap-8 lg:gap-12">
             {/* Info column */}
             <Reveal as="div" className="col-span-12 lg:col-span-5">
               <h2 className="font-display text-[clamp(2rem,4vw,3.2rem)] leading-[1] tracking-tight mb-10 text-balance">
@@ -245,6 +245,7 @@ export default function Contact() {
                         {site.address.street}<br />
                         {site.address.city}, {site.address.state} {site.address.zip}
                       </a>
+                      <p className="mt-2 text-sm text-muted-foreground">EV charging is available in the hotel parking lot.</p>
                     </div>
                   </div>
                 </li>

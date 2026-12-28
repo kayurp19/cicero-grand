@@ -1,5 +1,5 @@
 import { Link } from 'wouter';
-import { ArrowUpRight, MapPin, Star, Wifi, Coffee, Waves, Dumbbell, Dog, Car, Sparkles } from 'lucide-react';
+import { ArrowUpRight, MapPin, Star, Wifi, Coffee, Waves, Dumbbell, Dog, Car, Sparkles, PlugZap } from 'lucide-react';
 import { BookingWidget } from '../components/BookingWidget';
 import { Reveal } from '../components/Reveal';
 import { ResponsiveImage } from '../components/ResponsiveImage';
@@ -16,6 +16,7 @@ const tickerItems = [
   'Indoor heated pool',
   'Pet friendly',
   'Free parking',
+  'On-site EV charging',
   'Off I-81 · Exit 98',
   '13 min to downtown Syracuse',
   'Near Syracuse Airport',
@@ -26,7 +27,7 @@ const tickerItems = [
 ];
 
 const ICONS = {
-  Wifi, Coffee, Waves, Dumbbell, Dog, Car, Sparkles,
+  Wifi, Coffee, Waves, Dumbbell, Dog, Car, Sparkles, PlugZap,
 };
 
 export default function Home() {
@@ -74,6 +75,7 @@ export default function Home() {
         amenityFeature: [
           { '@type': 'LocationFeatureSpecification', name: 'Free Breakfast', value: true },
           { '@type': 'LocationFeatureSpecification', name: 'Free Parking', value: true },
+          { '@type': 'LocationFeatureSpecification', name: 'Electric vehicle charging', value: true },
           { '@type': 'LocationFeatureSpecification', name: 'Free WiFi', value: true },
           { '@type': 'LocationFeatureSpecification', name: 'Indoor Pool', value: true },
           { '@type': 'LocationFeatureSpecification', name: 'Fitness Center', value: true },
@@ -342,7 +344,7 @@ export default function Home() {
               { icon: 'Car', title: 'Free parking', sub: 'Cars, trucks, coaches' },
               { icon: 'Dog', title: 'Pet friendly', sub: 'Bring the whole family' },
               { icon: 'Sparkles', title: '100% smoke-free', sub: 'Inside and out' },
-              { icon: 'MapPin', title: 'I-81 · Exit 98', sub: 'Minutes from anywhere' },
+              { icon: 'PlugZap', title: 'EV charging', sub: 'On-site chargers' },
             ].map((a, i) => {
               const Icon = ((ICONS as any)[a.icon] || MapPin) as typeof MapPin;
               return (
@@ -373,7 +375,7 @@ export default function Home() {
       {/* AREA / LOCATION */}
       <section className="bg-muted/40 py-28 lg:py-36">
         <div className="max-w-[1400px] mx-auto px-5 lg:px-10">
-          <div className="grid grid-cols-12 gap-8 lg:gap-12">
+          <div className="grid grid-cols-12 gap-y-8 sm:gap-8 lg:gap-12">
             <Reveal as="div" className="col-span-12 lg:col-span-5">
               <span className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-muted-foreground mb-4">
                 ✦ The Area
