@@ -103,8 +103,8 @@ const corporateSchema = [
 
 const ROUTE_SCHEMA: Record<string, { title: string; description: string; schema: object[] }> = {
   "/": {
-    title: "Hotel in Cicero, NY Near Syracuse | Cicero Grand - Syracuse North",
-    description: "All-suite hotel in Cicero, NY off I-81 Exit 98, about 13 minutes from downtown Syracuse. Free hot breakfast, free parking, indoor pool and 100% smoke free.",
+    title: "Syracuse, NY Hotel off I-81 in Cicero | Cicero Grand - Syracuse North",
+    description: "All-suite Syracuse area hotel in Cicero, off I-81 Exit 98, 13 minutes from downtown Syracuse. Free hot breakfast, free parking and an indoor pool.",
     schema: [],
   },
   "/rooms": {
@@ -371,13 +371,13 @@ export function injectRouteSchema(html: string, route: string): string {
     // on mount; search and AI crawlers read it in the first HTML response.
     const homeLinks: [string, string][] = [
       ["/rooms", "Rooms and suites"], ["/amenities", "Amenities"],
-      ["/cicero-ny-hotels", "Hotels in Cicero, NY"], ["/hotels-syracuse-ny", "Hotels in Syracuse, NY"],
+      ["/hotels-syracuse-ny", "Hotels in Syracuse, NY"], ["/cicero-ny-hotels", "Hotels in Cicero, NY"],
       ["/hotels-near-syracuse-airport", "Hotels near Syracuse Airport"], ["/hotels-near-destiny-usa", "Hotels near Destiny USA"],
       ["/event-center", "Banquet hall and event center"], ["/event-center/weddings", "Wedding venues in Syracuse, NY"],
       ["/event-center/corporate-meetings", "Corporate meeting rooms"], ["/area", "Syracuse area guide"],
       ["/offers", "Offers"], ["/contact", "Contact"],
     ];
-    out = out.replace('<div id="root"></div>', `<div id="root"><main id="ssr-home" style="min-height:100vh;box-sizing:border-box;padding:8rem 1.5rem 3rem;background:#1c1a17;color:#fff"><p>All-suite hotel in Cicero, NY</p><h1>Cicero Grand - Syracuse North</h1><p>An all-suite hotel in Cicero, NY, just off I-81 Exit 98. About 13 minutes to downtown Syracuse and 8 to Syracuse Hancock Airport.</p><p>Every room is a suite. Breakfast is hot. Parking is free. The pool is open year-round. Destiny USA, Oneida Lake and the Micron site in Clay are all close by.</p><h2>Amenities</h2><ul><li>Free hot breakfast every morning</li><li>Indoor heated pool</li><li>Fitness center</li><li>Free Wi-Fi</li><li>Free parking for cars, trucks and coaches</li><li>Pet friendly</li><li>100% smoke free</li></ul><h2>What guests come to us for</h2><ul>${homeLinks.map(([href, label]) => `<li><a href="${href}">${label}</a></li>`).join("")}</ul><p>5875 Carmenica Drive, Cicero, NY 13039. Call <a href="tel:+13157520150">(315) 752-0150</a>.</p></main></div>`);
+    out = out.replace('<div id="root"></div>', `<div id="root"><main id="ssr-home" style="min-height:100vh;box-sizing:border-box;padding:8rem 1.5rem 3rem;background:#1c1a17;color:#fff"><p>All-suite hotel near Syracuse, NY</p><h1>Cicero Grand - Syracuse North</h1><p>An all-suite hotel just north of Syracuse, NY, off I-81 Exit 98 in Cicero. About 13 minutes to downtown Syracuse and 8 to Syracuse Hancock Airport.</p><p>Every room is a suite. Breakfast is hot. Parking is free. The pool is open year-round. Destiny USA, Oneida Lake and the Micron site in Clay are all close by.</p><h2>Amenities</h2><ul><li>Free hot breakfast every morning</li><li>Indoor heated pool</li><li>Fitness center</li><li>Free Wi-Fi</li><li>Free parking for cars, trucks and coaches</li><li>Pet friendly</li><li>100% smoke free</li></ul><h2>What guests come to us for</h2><ul>${homeLinks.map(([href, label]) => `<li><a href="${href}">${label}</a></li>`).join("")}</ul><p>5875 Carmenica Drive, Cicero, NY 13039. Call <a href="tel:+13157520150">(315) 752-0150</a>.</p></main></div>`);
   }
   if (route === "/area") {
     const guide = trips.map(({topic, links}) => `<h2>${topic}</h2><ul>${links.map(([href,label]) => `<li><a href="${href}">${label}</a></li>`).join("")}</ul>`).join("");
