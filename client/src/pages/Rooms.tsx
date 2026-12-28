@@ -53,7 +53,7 @@ export default function Rooms() {
     <>
       <PageHero
         eyebrow="The Suites"
-        image="/photos/king-jacuzzi.jpg"
+        image="/photos/king-suite.jpg"
         title={<>Eight suite types. <em className="italic font-light">No</em> regular rooms.</>}
         intro="Every stay at Cicero Grand comes with a separate living area, microwave, mini-fridge, pillow-top mattress, and 4K TV. Bedding and maximum occupancy vary by suite. Pick the layout — we'll handle the rest."
       />
