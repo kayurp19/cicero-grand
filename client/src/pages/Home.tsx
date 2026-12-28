@@ -36,9 +36,9 @@ export default function Home() {
   const testimonials = useContent<typeof testimonialsSeed>('testimonials');
 
   useSeo({
-    title: 'Hotel in Cicero, NY Near Syracuse | Cicero Grand - Syracuse North',
+    title: 'Syracuse, NY Hotel off I-81 in Cicero | Cicero Grand - Syracuse North',
     description:
-      'All-suite hotel in Cicero, NY off I-81 Exit 98, about 13 minutes from downtown Syracuse. Free hot breakfast, free parking, indoor pool and 100% smoke free.',
+      'All-suite Syracuse area hotel in Cicero, off I-81 Exit 98, 13 minutes from downtown Syracuse. Free hot breakfast, free parking and an indoor pool.',
     canonicalPath: '/',
     ogImage: '/photos/exterior-entrance.jpg',
     jsonLd: [
@@ -168,7 +168,7 @@ export default function Home() {
         <div className="relative z-10 h-full max-w-[1400px] mx-auto px-5 lg:px-10 pt-32 pb-32 lg:pb-40 flex flex-col">
           <div className="max-w-4xl text-white">
             <span className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] opacity-90 mb-6">
-              <span className="w-8 h-px bg-white/70" /> All-suite hotel in Cicero, NY
+              <span className="w-8 h-px bg-white/70" /> All-suite hotel near Syracuse, NY
             </span>
             <h1
               className="font-display text-[clamp(3.2rem,9vw,8.5rem)] leading-[0.92] tracking-[-0.02em] text-balance"
@@ -177,7 +177,7 @@ export default function Home() {
               Cicero Grand <span className="block text-[0.78em] leading-tight">- Syracuse North</span>
             </h1>
             <p className="mt-7 text-base md:text-lg max-w-xl opacity-90 leading-relaxed">
-              An all-suite hotel in Cicero, NY, just off I-81 Exit 98. About 13 minutes to downtown Syracuse and 8 to Syracuse Hancock Airport.
+              An all-suite hotel just north of Syracuse, NY, off I-81 Exit 98 in Cicero. About 13 minutes to downtown Syracuse and 8 to Syracuse Hancock Airport.
             </p>
           </div>
 
@@ -559,11 +559,11 @@ export default function Home() {
           </Reveal>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
             {[
+              { href: '/hotels-syracuse-ny', title: 'Hotels in Syracuse, NY', desc: 'All-suite hotel in Syracuse North at I-81 Exit 98, 13 minutes to downtown Syracuse. Free hot breakfast, indoor pool and free parking.' },
+              { href: '/hotels-near-destiny-usa', title: 'Hotels Near Destiny USA', desc: '11 minutes from Destiny USA for shopping, dining and go-karts, with free breakfast and free parking.' },
               { href: '/event-center/weddings', title: 'Wedding Venues in Syracuse, NY', desc: 'Rated 5.0/5.0 on WeddingWire. Bring your own caterer, on-site suites for guests, and a Getting Ready Room.' },
               { href: '/event-center/corporate-meetings', title: 'Corporate Meeting Rooms Syracuse', desc: 'Half-day, full-day and multi-day meetings 13 minutes from downtown Syracuse. Free A/V, Wi-Fi and parking.' },
               { href: '/cicero-ny-hotels', title: 'Hotels in Cicero, NY', desc: 'All-suite hotel at 5875 Carmenica Drive, off I-81 Exit 98. Close to Oneida Lake, Brewerton and Clay, with a 24-hour front desk.' },
-              { href: '/hotels-syracuse-ny', title: 'Hotels in Syracuse, NY', desc: 'All-suite hotel in Syracuse North at I-81 Exit 98, 13 minutes to downtown Syracuse. Free hot breakfast, indoor pool and free parking.' },
-              { href: '/hotels-near-destiny-usa', title: 'Hotels Near Destiny USA', desc: '11 minutes from Destiny USA for shopping, dining and go-karts, with free breakfast and free parking.' },
               { href: '/event-center', title: 'Banquet Hall & Event Center', desc: 'Weddings, showers, milestones, sports teams, celebrations of life. Up to 200 guests, with in-house or outside catering.' },
             ].map((item) => (
               <Link
