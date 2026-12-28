@@ -74,8 +74,8 @@ export const PAGE_SEO: Record<string, { title: string; description: string }> = 
     description: "See real photos of Cicero Grand's ballroom, suites, lobby, indoor pool and breakfast spaces in Cicero, NY. Explore the gallery and plan your visit.",
   },
   "/hotels-syracuse-ny": {
-    title: "Hotel Suites Near Syracuse, NY | Cicero Grand - Syracuse North",
-    description: "Compare king and two-queen suites in Cicero, NY, about 13 minutes from downtown Syracuse. Enjoy free hot breakfast, free parking and an indoor pool.",
+    title: "Hotels near Syracuse, NY | Cicero Grand - Syracuse North",
+    description: "All-suite hotel 13 minutes from downtown Syracuse, NY and 8 from the airport. Free hot breakfast, free parking and an indoor pool. Check rates and book direct.",
   },
   "/hotel-syracuse-ny": {
     title: "Cicero to Syracuse: Drive Times | Cicero Grand - Syracuse North",
