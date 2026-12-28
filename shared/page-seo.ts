@@ -42,8 +42,8 @@ export const PAGE_SEO: Record<string, { title: string; description: string }> = 
     description: "Explore direct-booking perks at The Cicero Grand: room upgrades and late checkout subject to availability, a return-stay offer, and a welcome amenity.",
   },
   "/": {
-    title: "Syracuse, NY All-Suite Hotel | Cicero Grand - Syracuse North",
-    description: "Stay in a smoke-free suite in Cicero, NY, about 13 minutes from downtown Syracuse via I-81. Enjoy free hot breakfast, free parking and an indoor pool.",
+    title: "Hotel in Cicero, NY Near Syracuse | Cicero Grand - Syracuse North",
+    description: "All-suite hotel in Cicero, NY off I-81 Exit 98, about 13 minutes from downtown Syracuse. Free hot breakfast, free parking, indoor pool and 100% smoke free.",
   },
   "/rooms": {
     title: "Hotel Suites in Cicero, NY | Cicero Grand - Syracuse North",

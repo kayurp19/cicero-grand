@@ -36,9 +36,9 @@ export default function Home() {
   const testimonials = useContent<typeof testimonialsSeed>('testimonials');
 
   useSeo({
-    title: 'Syracuse, NY All-Suite Hotel | Cicero Grand - Syracuse North',
+    title: 'Hotel in Cicero, NY Near Syracuse | Cicero Grand - Syracuse North',
     description:
-      'Stay in a smoke-free suite in Cicero, NY, about 13 minutes from downtown Syracuse via I-81. Enjoy free hot breakfast, free parking and an indoor pool.',
+      'All-suite hotel in Cicero, NY off I-81 Exit 98, about 13 minutes from downtown Syracuse. Free hot breakfast, free parking, indoor pool and 100% smoke free.',
     canonicalPath: '/',
     ogImage: '/photos/exterior-entrance.jpg',
     jsonLd: [
@@ -177,7 +177,7 @@ export default function Home() {
               Cicero Grand <span className="block text-[0.78em] leading-tight">- Syracuse North</span>
             </h1>
             <p className="mt-7 text-base md:text-lg max-w-xl opacity-90 leading-relaxed">
-              {site.shortDescription}
+              An all-suite hotel in Cicero, NY, just off I-81 Exit 98. About 13 minutes to downtown Syracuse and 8 to Syracuse Hancock Airport.
             </p>
           </div>
 
@@ -561,9 +561,9 @@ export default function Home() {
             {[
               { href: '/event-center/weddings', title: 'Wedding Venues in Syracuse, NY', desc: 'Rated 5.0/5.0 on WeddingWire. Bring your own caterer, on-site suites for guests, and a Getting Ready Room.' },
               { href: '/event-center/corporate-meetings', title: 'Corporate Meeting Rooms Syracuse', desc: 'Half-day, full-day and multi-day meetings 13 minutes from downtown Syracuse. Free A/V, Wi-Fi and parking.' },
+              { href: '/cicero-ny-hotels', title: 'Hotels in Cicero, NY', desc: 'All-suite hotel at 5875 Carmenica Drive, off I-81 Exit 98. Close to Oneida Lake, Brewerton and Clay, with a 24-hour front desk.' },
               { href: '/hotels-syracuse-ny', title: 'Hotels in Syracuse, NY', desc: 'All-suite hotel in Syracuse North at I-81 Exit 98, 13 minutes to downtown Syracuse. Free hot breakfast, indoor pool and free parking.' },
               { href: '/hotels-near-destiny-usa', title: 'Hotels Near Destiny USA', desc: '11 minutes from Destiny USA for shopping, dining and go-karts, with free breakfast and free parking.' },
-              { href: '/micron-crew-long-stay', title: 'Micron Crew Long-Stay', desc: 'Weekly and monthly rates for Micron contractors. 7 minutes to the Clay megafab, boat/truck parking, laundry on site.' },
               { href: '/event-center', title: 'Banquet Hall & Event Center', desc: 'Weddings, showers, milestones, sports teams, celebrations of life. Up to 200 guests, with in-house or outside catering.' },
             ].map((item) => (
               <Link
