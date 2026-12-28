@@ -171,18 +171,18 @@ const ROUTE_SCHEMA: Record<string, { title: string; description: string; schema:
   // Previously these pages inherited the homepage <title>, which killed rankings for
   // "hotels near micron", "hotels in cicero ny", etc. Now Googlebot sees unique metadata.
   "/hotels-near-destiny-usa": {
-    title: "Hotels Near Destiny USA · 12 Min from Mall · The Cicero Grand",
-    description: "Stay 12 minutes from Destiny USA at The Cicero Grand. Suite occupancy varies by room type. Free hot breakfast, indoor pool, free parking. Explore our direct-booking perks.",
+    title: "Hotel Near Destiny USA, Syracuse NY | Cicero Grand - Syracuse North",
+    description: "All-suite hotel about 11 minutes from Destiny USA in Syracuse, NY. Free hot breakfast, free parking and an indoor pool. Check rates and book direct.",
     schema: [],
   },
   "/hotels-near-syracuse-airport": {
-    title: "Hotels Near Syracuse Hancock Airport (SYR) · 14 Min · The Cicero Grand",
-    description: "Just 14 minutes from Syracuse Hancock International Airport. All-suite rooms, free breakfast, indoor pool, free parking — leave your car while you fly. Book direct.",
+    title: "Hotel Near Syracuse Airport (SYR) | Cicero Grand - Syracuse North",
+    description: "All-suite hotel about 8 minutes from Syracuse Airport (SYR). Free hot breakfast, free parking and an indoor pool, with a 24-hour front desk. Check rates and book direct.",
     schema: [],
   },
   "/hotels-near-jma-wireless-dome": {
-    title: "Hotels Near JMA Wireless Dome · Syracuse University · The Cicero Grand",
-    description: "Sixteen minutes from the JMA Wireless Dome and Syracuse University campus. All-suite rooms, free breakfast, free parking. Book your game-weekend stay direct.",
+    title: "Hotel Near JMA Wireless Dome | Cicero Grand - Syracuse North",
+    description: "All-suite hotel under 20 minutes from the JMA Wireless Dome. Free hot breakfast, free parking and an indoor pool for Syracuse games and concerts. Book direct.",
     schema: [],
   },
   "/hotels-near-micron": {
@@ -246,8 +246,8 @@ const ROUTE_SCHEMA: Record<string, { title: string; description: string; schema:
     schema: [],
   },
   "/hotels-near-syracuse-university": {
-    title: "Hotels Near Syracuse University · 15 Min from Campus · The Cicero Grand",
-    description: "All-suite hotel 15 minutes from Syracuse University campus and the JMA Wireless Dome. Parent weekend rates, group blocks for commencement + reunions, free breakfast. Book direct.",
+    title: "Hotel Near Syracuse University | Cicero Grand - Syracuse North",
+    description: "All-suite hotel under 20 minutes from Syracuse University. Free hot breakfast, free parking and an indoor pool. Good for campus visits and game weekends. Book direct.",
     schema: [],
   },
   "/hotels-near-crouse-hospital": {

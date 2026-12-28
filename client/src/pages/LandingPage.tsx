@@ -92,7 +92,7 @@ export default function LandingPage({ slug }: LandingPageProps) {
           </>
         }
         intro={data.subtitle}
-        compactTitle={tripPage || ['syracuse-airport', 'syracuse-hotels', 'syracuse-hotel'].includes(slug)}
+        compactTitle={tripPage || ['syracuse-airport', 'syracuse-hotels', 'syracuse-hotel', 'syracuse-university', 'jma-wireless-dome'].includes(slug)}
         actions={slug === 'syracuse-hotels' ? <>
           <a href={SITE.bookingUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-full bg-white text-black px-5 h-11 text-sm font-medium" data-testid="hero-book">
             Check dates & book <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
@@ -103,7 +103,7 @@ export default function LandingPage({ slug }: LandingPageProps) {
         </> : slug === 'pet-friendly-syracuse' ? <>
           <a href="tel:+13157520150" className="inline-flex items-center rounded-full bg-white text-black px-5 h-11 text-sm font-medium">Call to confirm pet availability</a>
           <Link href="/rooms" className="text-white underline underline-offset-4">Compare suites</Link>
-        </> : slug === 'syracuse-airport' || tripPage ? <>
+        </> : ['syracuse-airport', 'syracuse-university', 'jma-wireless-dome'].includes(slug) || tripPage ? <>
           <a href={SITE.bookingUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-full bg-white text-black px-5 h-11 text-sm font-medium">
             Check dates <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
           </a>

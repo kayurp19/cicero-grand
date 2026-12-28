@@ -2,9 +2,9 @@
   "destiny-usa": {
     "path": "/hotels-near-destiny-usa",
     "title": "Hotel Near Destiny USA, Syracuse NY | Cicero Grand - Syracuse North",
-    "description": "Stay 9.4 miles north of Destiny USA in Cicero. Plan the drive to the mall, compare suites and enjoy free hotel parking, hot breakfast and an indoor pool.",
+    "description": "All-suite hotel about 11 minutes from Destiny USA in Syracuse, NY. Free hot breakfast, free parking and an indoor pool. Check rates and book direct.",
     "h1": "Hotel near Destiny USA in Syracuse",
-    "subtitle": "About 11 minutes by car from the mall, with free hotel parking and hot breakfast.",
+    "subtitle": "About 11 minutes from the mall on I-81. Every room is a suite, and breakfast and parking are free.",
     "venue": {
       "name": "Destiny USA",
       "address": "9090 Destiny USA Dr, Syracuse, NY 13204",
@@ -13,24 +13,25 @@
     },
     "ogImage": "/photos/exterior-1.jpg",
     "highlights": [
-      "9.4 miles to Destiny USA",
-      "Indoor pool and fitness center",
-      "Microwave and mini-fridge in each suite",
-      "Free Wi-Fi and hotel parking"
+      "About 9.4 miles (roughly 11 minutes) to Destiny USA",
+      "Two Queen Suites sleep up to six",
+      "Indoor pool for after the mall",
+      "Free hot breakfast, parking and Wi-Fi",
+      "Microwave and mini-fridge in every suite"
     ],
-    "intro": "From Cicero Grand - Syracuse North, take I-81 south toward Syracuse. For navigation, use 9090 Destiny USA Drive, Syracuse, NY 13204. Allow extra time for holiday traffic and finding a space near your entrance.",
+    "intro": "Make a weekend of Destiny USA. Cicero Grand is a straight drive up I-81 from the mall, far enough out for easy free parking. Start with a free hot breakfast, spend the day on shops, go-karts, arcades and the ropes course, then bring everyone back to a suite and an indoor pool.",
     "why": [
       {
-        "title": "Choose your entrance",
-        "body": "If you have dinner or movie tickets, look up the venue on the mall directory before parking. Save a photo of your entrance for the return trip."
+        "title": "Plan your day at the mall",
+        "body": "Attractions and restaurants keep their own hours, so check the directory first. Save a photo of the entrance you parked near."
       },
       {
-        "title": "Shopping with family",
-        "body": "Compare beds and guest limits before choosing a suite. The separate living area gives you a place to unpack purchases without covering the beds."
+        "title": "Beds for your group",
+        "body": "King suites sleep up to four and a Two Queen Suite sleeps up to six. Every suite has a separate living area, microwave and mini-fridge."
       },
       {
-        "title": "Heading back to Cicero",
-        "body": "Take I-81 north toward Exit 98. Use 5875 Carmenica Drive, Cicero, NY 13039 for the hotel."
+        "title": "Easy drive back",
+        "body": "Take I-81 north to Exit 98. The hotel is at 5875 Carmenica Drive in Cicero, with free parking on site."
       }
     ],
     "nearby": [
@@ -40,12 +41,20 @@
     ],
     "faqs": [
       {
-        "q": "Can I walk to Destiny USA?",
-        "a": "Plan to drive or arrange a ride. The mall is about 9.4 miles away by road and the usual route uses the interstate."
+        "q": "How far is Cicero Grand from Destiny USA?",
+        "a": "About 9.4 miles, roughly 11 minutes south on I-81 in typical traffic. Allow extra time on holiday weekends."
       },
       {
         "q": "Is there a hotel shuttle to the mall?",
-        "a": "No. If you arrange a ride, agree on a specific mall entrance for pickup."
+        "a": "No. Plan to drive or use a rideshare, and choose a specific mall entrance for pickup."
+      },
+      {
+        "q": "How many people fit in a suite?",
+        "a": "King suites sleep up to four and Two Queen Suites sleep up to six. Enter everyone in your party when you check dates so you see the right options."
+      },
+      {
+        "q": "What is included with my stay?",
+        "a": "Free hot breakfast, parking and Wi-Fi, with access to the indoor pool and fitness center."
       },
       {
         "q": "Do restaurants and attractions follow store hours?",
@@ -75,67 +84,70 @@
   },
   "syracuse-airport": {
     "path": "/hotels-near-syracuse-airport",
-    "title": "Hotel Near Syracuse Hancock Airport (SYR) | Cicero Grand - Syracuse North",
-    "description": "Stay in a suite near Syracuse Hancock Airport (SYR) in Cicero, NY. Hot breakfast and parking during your stay are included. Arrange airport transportation separately.",
-    "h1": "All-suite hotel near Syracuse Hancock Airport (SYR)",
-    "subtitle": "Stay in Cicero before or after your flight. Hot breakfast and parking during your stay are included. Arrange your own airport ride; extended parking is not included.",
+    "title": "Hotel Near Syracuse Airport (SYR) | Cicero Grand - Syracuse North",
+    "description": "All-suite hotel about 8 minutes from Syracuse Airport (SYR). Free hot breakfast, free parking and an indoor pool, with a 24-hour front desk. Check rates and book direct.",
+    "h1": "All-suite hotel near Syracuse Airport (SYR)",
+    "subtitle": "About 6 miles and 8 minutes from the terminal, with a 24-hour front desk, free hot breakfast and free parking.",
     "venue": {
       "name": "Syracuse Hancock International Airport (SYR)",
       "address": "1000 Col. Eileen Collins Blvd, Syracuse, NY 13212",
-      "drive": "Check current route",
-      "miles": "Hotel: I-81 Exit 98"
+      "drive": "8 minutes",
+      "miles": "5.9 mi via I-81"
     },
     "ogImage": "/photos/exterior-entrance.jpg",
     "highlights": [
-      "All-suite hotel in Cicero, NY",
-      "Microwave and mini-fridge in every suite",
+      "About 5.9 miles (roughly 8 minutes) to Syracuse Hancock International Airport",
+      "24-hour front desk for late arrivals",
       "Free hot breakfast, parking and Wi-Fi",
+      "Every room is a suite with a microwave and mini-fridge",
       "Indoor pool and fitness center",
-      "Pet-friendly stays; contact us for current pet policies",
-      "Convenient access from I-81 Exit 98"
+      "About 13 minutes to downtown Syracuse on I-81"
     ],
-    "intro": "Traveling through Syracuse Hancock International Airport? Stay at The Cicero Grand in Cicero, NY, off I-81 Exit 98. Settle into a suite with a microwave and mini-fridge, enjoy free hot breakfast, and use free hotel parking during your stay. Check your flight schedule and arrange transportation before you travel.",
+    "intro": "Flying in or out of Syracuse Hancock International Airport? Cicero Grand is about 8 minutes north, right off I-81 Exit 98. Land late and the front desk is open. Leave in the morning after a free hot breakfast. Your room is a full suite, so there is space to repack, work or let the kids unwind before the flight.",
     "why": [
       {
-        "title": "Suites for your trip",
-        "body": "Choose an all-suite hotel with a microwave, mini-fridge and space to settle in before or after your flight. View room details for the layout and occupancy that fit your party."
+        "title": "Late landing, open desk",
+        "body": "The front desk is staffed 24 hours. If your flight is delayed, call (315) 752-0150 and we will know to expect you."
       },
       {
-        "title": "Breakfast included",
-        "body": "Free hot breakfast is included. Contact the front desk for current breakfast hours when planning an early departure."
+        "title": "Beds for your group",
+        "body": "King suites sleep up to four and a Two Queen Suite sleeps up to six. Every suite has a separate living area, microwave and mini-fridge."
       },
       {
-        "title": "Plan your airport transfer",
-        "body": "Arrange your airport transportation separately. Call (315) 752-0150 with questions before arrival; a complimentary shuttle is not promised with your reservation."
+        "title": "Getting to and from SYR",
+        "body": "Drive, taxi or rideshare takes about 8 minutes in typical traffic. We do not run an airport shuttle."
       }
     ],
     "nearby": [
-      "Syracuse Hancock International Airport (SYR)",
-      "I-81 Exit 98",
-      "Downtown Syracuse",
-      "Destiny USA",
-      "Micron project site in Clay, NY"
+      "Syracuse Hancock International Airport: about 5.9 miles, ~8 minutes",
+      "Destiny USA: about 9.4 miles, ~11 minutes",
+      "Downtown Syracuse: about 10.8 miles, ~13 minutes",
+      "Micron site in Clay: about 3.1 miles, ~7 minutes"
     ],
     "faqs": [
       {
-        "q": "Where is the hotel located?",
-        "a": "The Cicero Grand is at 5875 Carmenica Drive, Cicero, NY 13039, off I-81 Exit 98. Use current navigation for your route and allow for traffic."
+        "q": "How far is Cicero Grand from Syracuse Airport?",
+        "a": "About 5.9 miles, roughly 8 minutes by car in typical traffic. The hotel is at 5875 Carmenica Drive, Cicero, NY 13039, off I-81 Exit 98."
       },
       {
-        "q": "Is airport transportation included?",
-        "a": "Please arrange airport transportation separately. Contact the front desk at (315) 752-0150 for questions before booking; do not assume a complimentary airport shuttle is included."
+        "q": "Can I check in late at night?",
+        "a": "Yes. The front desk is staffed 24 hours. Call (315) 752-0150 if you expect to arrive after midnight."
+      },
+      {
+        "q": "Is there an airport shuttle?",
+        "a": "No. Plan to drive, take a taxi or use a rideshare."
       },
       {
         "q": "Can I leave my car while I fly?",
-        "a": "Parking is free during your hotel stay. Contact the front desk before booking if you need parking beyond your stay; extended parking is subject to confirmation and is not included as a published park-and-fly package."
+        "a": "Parking is free during your hotel stay. If you need to leave a car longer, call the front desk before you book to ask what is possible."
       },
       {
-        "q": "Is breakfast included?",
-        "a": "Yes, free hot breakfast is included. Ask the front desk about current serving hours before an early flight."
+        "q": "What is included with my stay?",
+        "a": "Free hot breakfast, parking and Wi-Fi, with access to the indoor pool and fitness center."
       },
       {
-        "q": "Do the suites have kitchenettes?",
-        "a": "No. Suites have a microwave and mini-fridge, not a kitchenette or full kitchen."
+        "q": "How many people fit in a suite?",
+        "a": "King suites sleep up to four and Two Queen Suites sleep up to six. Enter everyone in your party when you check dates so you see the right options."
       }
     ],
     "internalLinks": [
@@ -157,75 +169,69 @@
   "jma-wireless-dome": {
     "path": "/hotels-near-jma-wireless-dome",
     "title": "Hotel Near JMA Wireless Dome | Cicero Grand - Syracuse North",
-    "description": "Visiting JMA Wireless Dome? Stay at Cicero Grand in Cicero, NY, with all-suite rooms, free breakfast and parking. Check dates and direct availability.",
-    "h1": "Hotels Near the JMA Wireless Dome & Syracuse University",
-    "subtitle": "Sixteen minutes north of campus. The smart choice for game weekends, parents weekends, and recruiting visits.",
+    "description": "All-suite hotel under 20 minutes from the JMA Wireless Dome. Free hot breakfast, free parking and an indoor pool for Syracuse games and concerts. Book direct.",
+    "h1": "Hotel near the JMA Wireless Dome",
+    "subtitle": "Under 20 minutes from the Dome in normal traffic. Room for the whole group, with free hot breakfast and free parking.",
     "venue": {
       "name": "JMA Wireless Dome",
       "address": "900 Irving Ave, Syracuse, NY 13244",
-      "drive": "16 minutes",
-      "miles": "12 mi north on I-81"
+      "drive": "19 minutes",
+      "miles": "12.5 mi south on I-81"
     },
     "ogImage": "/photos/exterior-1.jpg",
     "highlights": [
-      "16 minutes from the JMA Wireless Dome and SU campus",
-      "Suites with a microwave and mini-fridge; confirm occupancy",
-      "Free hot breakfast, indoor heated pool, fitness center",
-      "Free parking — including oversized for RVs and tour buses",
-      "Group rates available for athletic teams and families",
-      "Pet-friendly — bring the family dog"
+      "About 12.5 miles to the Dome, under 20 minutes in normal traffic",
+      "Two Queen Suites sleep up to six",
+      "Free hot breakfast the morning after",
+      "Free hotel parking and Wi-Fi",
+      "Indoor pool and fitness center",
+      "Group blocks for teams, fans and families"
     ],
-    "intro": "Make your Dome trip easier to plan from a hotel base in Cicero. Check the event start time, entrance and venue parking before choosing your departure time; allow extra time for game-day or concert traffic. After the event, return to an all-suite room with a microwave and mini-fridge. Hotel parking is included, but event parking and transportation are separate arrangements.",
+    "intro": "In town for a Syracuse game or a Dome concert? Stay north of the crowds at Cicero Grand, off I-81 Exit 98. Bring the family or split a Two Queen Suite with friends, enjoy a free hot breakfast the next morning and skip the late drive home.",
     "why": [
       {
-        "title": "Built for game weekends",
-        "body": "All-suite rooms with a microwave and mini-fridge. Confirm occupancy and bedding for your selected room before booking; sleeper availability must be confirmed with the hotel."
+        "title": "Beds for your group",
+        "body": "King suites sleep up to four and a Two Queen Suite sleeps up to six. Every suite has a separate living area, microwave and mini-fridge."
       },
       {
-        "title": "Group-friendly",
-        "body": "We host visiting teams, recruiting groups, and family blocks. Call our sales team for group rates and direct billing — (315) 715-7410."
+        "title": "Before you leave for the Dome",
+        "body": "Check the event start time, bag policy and parking with the venue. Leave extra time, since traffic builds near campus."
       },
       {
-        "title": "A quiet night's sleep",
-        "body": "Sixteen minutes north of campus, our all-suite rooms give you a real night's sleep before the next game."
+        "title": "Teams and groups",
+        "body": "Ask about a block of suites and group rates for your team, fan group or family. Call sales at (315) 715-7410."
       }
     ],
     "nearby": [
-      "Syracuse University (Quad, Hendricks Chapel) — 16 min",
-      "SUNY ESF — 16 min",
-      "Crouse Hospital · Upstate Medical · VA — 15 min",
-      "Le Moyne College — 15 min",
-      "Armory Square (dining) — 15 min",
-      "Carrier Circle / I-481 — 10 min"
+      "Syracuse University: about 12 miles",
+      "Downtown Syracuse and Armory Square: about 10.8 miles, ~13 minutes",
+      "Destiny USA: about 9.4 miles, ~11 minutes",
+      "Syracuse Hancock International Airport: about 5.9 miles, ~8 minutes"
     ],
     "faqs": [
       {
-        "q": "How far is The Cicero Grand from Syracuse University?",
-        "a": "Sixteen minutes by car. Straight south on I-81 to the Adams Street exit, then a few minutes to the Dome and main campus."
+        "q": "How far is the JMA Wireless Dome from Cicero Grand?",
+        "a": "About 12.5 miles south on I-81, under 20 minutes in normal traffic. Allow extra time on event days."
       },
       {
-        "q": "Do you offer group rates for SU sports teams or families?",
-        "a": "Yes. Call our sales line at (315) 715-7410 for group blocks, athletic team rates, and direct billing. We host visiting teams across multiple sports throughout the year."
+        "q": "Can I walk to the Dome?",
+        "a": "No. Plan to drive or use a rideshare."
       },
       {
-        "q": "Is there parking at the JMA Wireless Dome?",
-        "a": "Dome parking exists but fills early on game days. Many fans drive in, park, and stay overnight at hotels like ours — far cheaper than premium event parking, plus you get breakfast."
+        "q": "Is there parking at the Dome?",
+        "a": "Event parking is separate from your hotel stay and can fill early. Check options with the venue before you go. Hotel parking is free."
       },
       {
-        "q": "Can I walk from your hotel to the Dome?",
-        "a": "No — twelve miles is too far to walk. Drive (16 min) or rideshare. Many guests rideshare to the Dome to avoid game-day parking."
+        "q": "Do you offer group rates for teams or families?",
+        "a": "Yes. Call sales at (315) 715-7410 with your dates and number of rooms."
       },
       {
-        "q": "How far is the JMA Wireless Dome from your hotel?",
-        "a": "About 15 minutes south via I-81. Easy game-day drive."
+        "q": "How many people fit in a suite?",
+        "a": "King suites sleep up to four and Two Queen Suites sleep up to six. Enter everyone in your party when you check dates so you see the right options."
       },
       {
-        "q": "Do you offer SU football game-day packages?",
-        "a": "Yes — call (315) 715-7410 for game weekend rates and group blocks."
-      },
-      {
-        "q": "Can I book a group block for a graduation or reunion?",
-        "a": "Yes. We hold blocks for SU commencement, alumni weekends, and reunions. Call the sales team early — May weekends fill fast."
+        "q": "What is included with my stay?",
+        "a": "Free hot breakfast, parking and Wi-Fi, with access to the indoor pool and fitness center."
       }
     ],
     "internalLinks": [
@@ -1626,71 +1632,65 @@
   "syracuse-university": {
     "path": "/hotels-near-syracuse-university",
     "title": "Hotel Near Syracuse University | Cicero Grand - Syracuse North",
-    "description": "Visiting Syracuse University? Stay at Cicero Grand in Cicero, NY, with all-suite rooms, free breakfast and parking. Check dates and direct availability.",
+    "description": "All-suite hotel under 20 minutes from Syracuse University. Free hot breakfast, free parking and an indoor pool. Good for campus visits and game weekends. Book direct.",
     "h1": "Hotels Near Syracuse University",
-    "subtitle": "16 minutes to campus — for parents, recruits, alumni weekends, and visiting professors.",
+    "subtitle": "Under 20 minutes from campus in normal traffic, with a full suite, free hot breakfast and free parking.",
     "venue": {
       "name": "Syracuse University",
       "address": "900 S Crouse Ave, Syracuse, NY 13210",
-      "drive": "16 minutes",
-      "miles": "10.2 mi via I-81 S"
+      "drive": "18 minutes",
+      "miles": "12 mi via I-81 S"
     },
     "ogImage": "/photos/exterior-entrance.jpg",
     "highlights": [
-      "16 minutes to SU campus and the JMA Wireless Dome",
-      "Parent weekend, recruit, and reunion rates",
-      "Group blocks for commencement (call early)",
-      "Suites with a microwave and mini-fridge; confirm occupancy",
-      "Free hot breakfast · indoor pool · free parking",
-      "A quiet all-suite base — real sleep after game night"
+      "About 12 miles to campus, under 20 minutes in normal traffic",
+      "Two Queen Suites sleep up to six",
+      "Free hot breakfast, parking and Wi-Fi",
+      "Indoor pool and fitness center",
+      "Suite blocks for families, teams and commencement"
     ],
-    "intro": "Plan a Syracuse University visit around your campus schedule, not just your room dates. Confirm the building, tour meeting point or event entrance with the university, and review campus parking instructions before traveling from Cicero. Tell our team how many guests are coming so you can confirm suitable room occupancy and bedding before booking.",
+    "intro": "Coming to Syracuse for a campus tour, a game, move-in or graduation? Cicero Grand is north of the city off I-81 Exit 98, with room for the whole family in one suite. Have a free hot breakfast, drive down for the day and come back to a quiet room and an indoor pool.",
     "why": [
       {
-        "title": "Big suites for the whole family",
-        "body": "All-suite rooms with a microwave and mini-fridge. Confirm occupancy and bedding for your selected room before booking; sleeper availability must be confirmed with the hotel."
+        "title": "Beds for your group",
+        "body": "King suites sleep up to four and a Two Queen Suite sleeps up to six. Every suite has a separate living area, microwave and mini-fridge."
       },
       {
-        "title": "SU commencement and reunion blocks",
-        "body": "May commencement, October Homecoming, and reunion weekends all fill fast. We hold group blocks — call sales at (315) 715-7410 to lock rooms early."
+        "title": "Commencement and reunions",
+        "body": "May commencement, homecoming and reunion weekends fill early. Call sales at (315) 715-7410 to ask about a block of suites."
       },
       {
         "title": "Quiet after the game",
-        "body": "We're 16 minutes north of campus — a quiet all-suite base for a real night's sleep after the game."
+        "body": "You are away from campus traffic when the day ends, with free parking at the door."
       }
     ],
     "nearby": [
-      "Syracuse University campus — 16 min",
-      "JMA Wireless Dome (SU football, basketball, lacrosse) — 16 min",
-      "SUNY Upstate Medical — 15 min",
-      "Downtown Syracuse — 13 min",
-      "Destiny USA — 11 min",
-      "Syracuse Hancock Airport — 8 min"
+      "Syracuse University: about 12 miles",
+      "JMA Wireless Dome: about 12.5 miles",
+      "Downtown Syracuse: about 10.8 miles, ~13 minutes",
+      "Destiny USA: about 9.4 miles, ~11 minutes",
+      "Syracuse Hancock International Airport: about 5.9 miles, ~8 minutes"
     ],
     "faqs": [
       {
-        "q": "How far is Syracuse University from your hotel?",
-        "a": "About 16 minutes south via I-81. Straight drive to campus and to the JMA Wireless Dome."
+        "q": "How far is Cicero Grand from Syracuse University?",
+        "a": "About 12 miles south on I-81, under 20 minutes in normal traffic. Allow more time on game days and move-in weekends."
       },
       {
-        "q": "Do you offer SU parent or recruit rates?",
-        "a": "Yes. Call sales at (315) 715-7410 for parent weekend, recruit, and family rates."
+        "q": "How many people fit in a suite?",
+        "a": "King suites sleep up to four and Two Queen Suites sleep up to six. Enter everyone in your party when you check dates so you see the right options."
       },
       {
-        "q": "Can I book a group block for commencement or reunions?",
-        "a": "Yes. We hold blocks for commencement, Homecoming, and reunion weekends. Call the sales team early — those weekends fill fast."
+        "q": "Can I book a group block for commencement or a reunion?",
+        "a": "Yes, subject to availability. Call sales at (315) 715-7410 early, since those weekends fill fast."
       },
       {
-        "q": "Do the suites sleep a family of four?",
-        "a": "All-suite rooms with a microwave and mini-fridge. Confirm occupancy and bedding for your selected room before booking; sleeper availability must be confirmed with the hotel."
+        "q": "Where do I park on campus?",
+        "a": "Check parking directions from Syracuse University for your visit. Parking at the hotel is free during your stay."
       },
       {
-        "q": "Is there parking on-site for the football game?",
-        "a": "Yes — free parking on-site, then rideshare or drive to the JMA Dome. Much easier than parking near campus."
-      },
-      {
-        "q": "How far is downtown Syracuse from the hotel?",
-        "a": "Downtown Syracuse is about 13 minutes south on I-81, and the SU campus is about 16 minutes."
+        "q": "What is included with my stay?",
+        "a": "Free hot breakfast, parking and Wi-Fi, with access to the indoor pool and fitness center."
       }
     ],
     "internalLinks": [
