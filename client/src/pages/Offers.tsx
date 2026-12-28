@@ -3,11 +3,13 @@ import { PageHero } from '../components/PageHero';
 import { Reveal } from '../components/Reveal';
 import { useContent } from '../lib/content';
 import { useSeo } from '../hooks/useSeo';
+import { DIRECT_RATE_OFFER, directRateActive } from '../lib/direct-rate';
 import offersSeed from '../content/offers.json';
 import siteSeed from '../content/site.json';
 
 export default function Offers() {
-  const offers = useContent<typeof offersSeed>('offers');
+  const savedOffers = useContent<typeof offersSeed>('offers');
+  const offers = directRateActive() ? [DIRECT_RATE_OFFER, ...savedOffers] : savedOffers;
   const site = useContent<typeof siteSeed>('site');
 
   useSeo({
