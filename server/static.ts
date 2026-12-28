@@ -103,8 +103,8 @@ const corporateSchema = [
 
 const ROUTE_SCHEMA: Record<string, { title: string; description: string; schema: object[] }> = {
   "/": {
-    title: "Syracuse, NY All-Suite Hotel | Cicero Grand - Syracuse North",
-    description: "Stay in a smoke-free suite in Cicero, NY, about 13 minutes from downtown Syracuse via I-81. Enjoy free hot breakfast, free parking and an indoor pool.",
+    title: "Hotel in Cicero, NY Near Syracuse | Cicero Grand - Syracuse North",
+    description: "All-suite hotel in Cicero, NY off I-81 Exit 98, about 13 minutes from downtown Syracuse. Free hot breakfast, free parking, indoor pool and 100% smoke free.",
     schema: [],
   },
   "/rooms": {
@@ -267,27 +267,27 @@ const ROUTE_SCHEMA: Record<string, { title: string; description: string; schema:
   },
   "/hotels-near-rtx-raytheon-syracuse": {
     title: "Hotels Near RTX / Raytheon East Syracuse · 12 Min · The Cicero Grand",
-    description: "All-suite hotel 12 minutes from RTX/Raytheon Technologies in East Syracuse. Direct billing for defense corporate accounts, quiet suites, secure parking. Book direct at (315) 883-8288.",
+    description: "All-suite hotel 12 minutes from RTX/Raytheon Technologies in East Syracuse. Direct billing for defense corporate accounts, quiet suites, secure parking. Book direct at (315) 752-0150.",
     schema: [],
   },
   "/hotels-near-raytheon-syracuse": {
     title: "Hotels Near Raytheon East Syracuse · 12 Min · The Cicero Grand",
-    description: "All-suite hotel 12 minutes from Raytheon/RTX in East Syracuse. Direct billing for defense corporate accounts, quiet suites, secure parking. Book direct at (315) 883-8288.",
+    description: "All-suite hotel 12 minutes from Raytheon/RTX in East Syracuse. Direct billing for defense corporate accounts, quiet suites, secure parking. Book direct at (315) 752-0150.",
     schema: [],
   },
   "/hotels-near-national-grid-syracuse": {
     title: "Hotels Near National Grid Syracuse · Storm-Response Rates · The Cicero Grand",
-    description: "All-suite hotel 12 minutes from National Grid's Syracuse offices. Emergency storm-response block pricing, direct billing, hot breakfast starting 6 AM, free parking. Book direct at (315) 883-8288.",
+    description: "All-suite hotel 12 minutes from National Grid's Syracuse offices. Emergency storm-response block pricing, direct billing, hot breakfast starting 6 AM, free parking. Book direct at (315) 752-0150.",
     schema: [],
   },
   "/hotels-near-va-medical-center-syracuse": {
     title: "Hotels Near Syracuse VA Medical Center · Veteran Rates · The Cicero Grand",
-    description: "All-suite hotel 18 minutes from Syracuse VA Medical Center. Veteran discount, patient-family rates, ADA rooms with roll-in shower, 24/7 check-in, free breakfast, free parking. Book direct at (315) 883-8288.",
+    description: "All-suite hotel 18 minutes from Syracuse VA Medical Center. Veteran discount, patient-family rates, ADA rooms with roll-in shower, 24/7 check-in, free breakfast, free parking. Book direct at (315) 752-0150.",
     schema: [],
   },
   "/hotels-near-le-moyne-college": {
     title: "Hotels Near Le Moyne College · 18 Min · Parent Weekend Rates · The Cicero Grand",
-    description: "All-suite hotel 18 minutes from Le Moyne College campus. Parent-weekend rates, group blocks for athletic teams and admitted-student events, free breakfast, free parking. Book direct at (315) 883-8288.",
+    description: "All-suite hotel 18 minutes from Le Moyne College campus. Parent-weekend rates, group blocks for athletic teams and admitted-student events, free breakfast, free parking. Book direct at (315) 752-0150.",
     schema: [],
   },
 };
@@ -366,6 +366,19 @@ export function injectRouteSchema(html: string, route: string): string {
     </head>`);
   }
   if (landing) out = injectLandingContent(out, landing as any);
+  if (route === "/") {
+    // The same copy and links visitors see on the homepage. React replaces it
+    // on mount; search and AI crawlers read it in the first HTML response.
+    const homeLinks: [string, string][] = [
+      ["/rooms", "Rooms and suites"], ["/amenities", "Amenities"],
+      ["/cicero-ny-hotels", "Hotels in Cicero, NY"], ["/hotels-syracuse-ny", "Hotels in Syracuse, NY"],
+      ["/hotels-near-syracuse-airport", "Hotels near Syracuse Airport"], ["/hotels-near-destiny-usa", "Hotels near Destiny USA"],
+      ["/event-center", "Banquet hall and event center"], ["/event-center/weddings", "Wedding venues in Syracuse, NY"],
+      ["/event-center/corporate-meetings", "Corporate meeting rooms"], ["/area", "Syracuse area guide"],
+      ["/offers", "Offers"], ["/contact", "Contact"],
+    ];
+    out = out.replace('<div id="root"></div>', `<div id="root"><main id="ssr-home" style="min-height:100vh;box-sizing:border-box;padding:8rem 1.5rem 3rem;background:#1c1a17;color:#fff"><p>All-suite hotel in Cicero, NY</p><h1>Cicero Grand - Syracuse North</h1><p>An all-suite hotel in Cicero, NY, just off I-81 Exit 98. About 13 minutes to downtown Syracuse and 8 to Syracuse Hancock Airport.</p><p>Every room is a suite. Breakfast is hot. Parking is free. The pool is open year-round. Destiny USA, Oneida Lake and the Micron site in Clay are all close by.</p><h2>Amenities</h2><ul><li>Free hot breakfast every morning</li><li>Indoor heated pool</li><li>Fitness center</li><li>Free Wi-Fi</li><li>Free parking for cars, trucks and coaches</li><li>Pet friendly</li><li>100% smoke free</li></ul><h2>What guests come to us for</h2><ul>${homeLinks.map(([href, label]) => `<li><a href="${href}">${label}</a></li>`).join("")}</ul><p>5875 Carmenica Drive, Cicero, NY 13039. Call <a href="tel:+13157520150">(315) 752-0150</a>.</p></main></div>`);
+  }
   if (route === "/area") {
     const guide = trips.map(({topic, links}) => `<h2>${topic}</h2><ul>${links.map(([href,label]) => `<li><a href="${href}">${label}</a></li>`).join("")}</ul>`).join("");
     out = out.replace('<div id="root"></div>', `<div id="root"><main><h1>Syracuse area guide</h1>${guide}<h2 id="oneida-lake">Oneida Lake</h2><p>Plan a fishing or boating trip from Brewerton.</p></main></div>`);
@@ -438,6 +451,8 @@ export function serveStatic(app: Express) {
     "/hotels-baldwinsville-ny": "/",
     "/hotels-brewerton-ny": "/",
     "/hotels-east-syracuse-ny": "/",
+    "/hotels-cicero-ny": "/cicero-ny-hotels",
+    "/hotel-cicero-ny": "/cicero-ny-hotels",
   };
   app.use((req, res, next) => {
     const fullPath = req.originalUrl.split("?")[0].replace(/\/+$/, "") || "/";
