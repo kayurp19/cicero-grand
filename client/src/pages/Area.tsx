@@ -1,3 +1,4 @@
+import { ClickToLoad } from '@/components/ClickToLoad';
 import { Link } from 'wouter';
 import { ArrowUpRight, MapPin, ChevronDown, Waves } from 'lucide-react';
 import { PageHero } from '../components/PageHero';
@@ -607,6 +608,14 @@ export default function Area() {
 
           <Reveal>
             <div className="rounded-3xl overflow-hidden border border-border bg-background shadow-sm">
+              <ClickToLoad
+                provider="Visit Syracuse"
+                heading="See what's on around Syracuse"
+                buttonLabel="Show calendar"
+                link="https://events.visitsyracuse.com/events/"
+                linkLabel="Open Visit Syracuse"
+                className="min-h-[280px]"
+              >
               <iframe
                 src="https://events.visitsyracuse.com/events/"
                 title="Syracuse area events calendar — powered by Visit Syracuse"
@@ -614,6 +623,7 @@ export default function Area() {
                 className="w-full h-[900px] border-0"
                 referrerPolicy="no-referrer-when-downgrade"
               />
+              </ClickToLoad>
             </div>
             <p className="text-xs text-muted-foreground mt-4 text-center">
               Calendar courtesy of{' '}

@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef, FormEvent } from 'react';
+import { ClickToLoad } from '@/components/ClickToLoad';
 import { Phone, Mail, MapPin, Clock, Send } from 'lucide-react';
 import { PageHero } from '../components/PageHero';
 import { Reveal } from '../components/Reveal';
@@ -500,21 +501,23 @@ export default function Contact() {
       {/* Map */}
       <section className="bg-muted/30 pb-24 lg:pb-32">
         <div className="max-w-[1400px] mx-auto px-5 lg:px-10">
-          <a
-            href={mapsUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            data-testid="link-map"
-            className="block aspect-[16/7] rounded-3xl overflow-hidden bg-foreground relative group"
-          >
-            <iframe
-              title="Map to Cicero Grand"
-              src={`https://www.google.com/maps?q=${encodeURIComponent(site.address.full)}&output=embed`}
-              className="absolute inset-0 w-full h-full"
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-            />
-          </a>
+          <div className="rounded-3xl overflow-hidden border border-border" data-testid="map-panel">
+            <ClickToLoad
+              provider="Google Maps"
+              heading={site.address.full}
+              buttonLabel="Show map"
+              link={mapsUrl}
+              linkLabel="Get directions"
+              className="min-h-[280px]"
+            >
+              <iframe
+                title="Map to Cicero Grand"
+                src={`https://www.google.com/maps?q=${encodeURIComponent(`The Cicero Grand, ${site.address.full}`)}&output=embed`}
+                className="block w-full h-[360px] lg:h-[520px] border-0"
+                referrerPolicy="no-referrer-when-downgrade"
+              />
+            </ClickToLoad>
+          </div>
         </div>
       </section>
     </>
