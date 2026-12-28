@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef } from 'react';
 import { X } from 'lucide-react';
 import site from '../content/site.json';
+import { directRateActive } from '@/lib/direct-rate';
 import { getPreferenceStorage } from '@/lib/preference-storage';
 
 const STORAGE_KEY = 'cg_banner_dismissed';
@@ -64,8 +65,8 @@ export function RateBanner() {
     >
       <div className="max-w-[1400px] mx-auto px-4 lg:px-10 py-2 lg:py-2 flex items-center gap-3 text-[12px] lg:text-[13px]">
         <p className="flex-1 leading-tight">
-          <strong className="font-semibold">Book direct with us</strong>
-          <span className="opacity-80"> · thoughtful perks for your stay.</span>
+          <strong className="font-semibold">{directRateActive() ? 'Book direct, save 15%' : 'Book direct with us'}</strong>
+          <span className="opacity-80">{directRateActive() ? ' · on non-refundable winter stays through March.' : ' · thoughtful perks for your stay.'}</span>
           <a
             href={site.bookingUrl}
             target="_blank"

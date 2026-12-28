@@ -1,3 +1,4 @@
+import { directRateActive } from '../lib/direct-rate';
 import { Link } from 'wouter';
 import { hasTripDistance } from '@shared/trip-guide';
 import { ArrowUpRight, MapPin, Check, ChevronDown, Phone, Star } from 'lucide-react';
@@ -186,10 +187,12 @@ export default function LandingPage({ slug }: LandingPageProps) {
                     Book direct
                   </span>
                   <h3 className="font-display text-3xl lg:text-4xl tracking-tight mt-3">
-                    A little extra for your stay.
+                    {directRateActive() ? 'Save 15% this winter.' : 'A little extra for your stay.'}
                   </h3>
                   <p className="mt-4 text-sm text-background/75 leading-relaxed">
-                    Explore our direct-booking perks and get help from our hotel team.
+                    {directRateActive()
+                      ? 'Choose Book Direct Rate for 15% off our non-refundable rate on most suites, for stays through March 2027.'
+                      : 'Explore our direct-booking perks and get help from our hotel team.'}{' '}
                     Our suites include a microwave, mini-fridge and separate living area.
                   </p>
                   <div className="mt-6 space-y-3">
