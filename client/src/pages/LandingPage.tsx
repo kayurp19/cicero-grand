@@ -323,7 +323,7 @@ export default function LandingPage({ slug }: LandingPageProps) {
               {data.reviews.map((r: any, i: number) => (
                 <Reveal key={i}>
                   <figure className="bg-background border border-border rounded-3xl p-7 h-full">
-                    <div className="flex gap-0.5 mb-4" aria-label={`${r.rating} out of 5 stars`}>
+                    <div role="img" className="flex gap-0.5 mb-4" aria-label={`${r.rating} out of 5 stars`}>
                       {Array.from({ length: r.rating }).map((_, idx) => (
                         <Star
                           key={idx}

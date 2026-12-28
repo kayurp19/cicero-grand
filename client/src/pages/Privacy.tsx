@@ -10,7 +10,7 @@ export default function Privacy() {
     canonicalPath: '/privacy',
   });
 
-  const lastUpdated = 'October 28, 2026';
+  const lastUpdated = 'December 28, 2026';
 
   return (
     <>
@@ -148,7 +148,14 @@ export default function Privacy() {
             </div>
 
             <div>
-              <h2 className="font-display text-2xl tracking-tight mb-3">9. Third-party links</h2>
+              <h2 className="font-display text-2xl tracking-tight mb-3">9. Third-party links, maps and events</h2>
+              <p>
+                The Contact page shows our address without loading Google Maps. The Area Guide
+                also keeps the Visit Syracuse calendar off until you choose to view it. Selecting
+                Show map, Show calendar or a provider’s link connects your browser to that provider,
+                which receives your IP address and may use cookies. Opening these services does
+                not turn on the hotel website’s optional analytics or advertising tools.
+              </p>
               <p>
                 Our site may link to third-party services (Cloudbeds, Visit Syracuse,
                 Google Maps, social media). Their privacy practices are governed by their own

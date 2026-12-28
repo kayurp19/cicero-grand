@@ -295,7 +295,7 @@ export default function Area() {
               {(area.seasonal as any[]).map((s, i) => (
                 <Reveal key={s.name} delay={i * 40}>
                   <article className="h-full bg-card border border-card-border rounded-2xl p-6 lg:p-7">
-                    <span className="text-[11px] uppercase tracking-[0.16em] text-primary/80">
+                    <span className="text-[11px] uppercase tracking-[0.16em] text-foreground">
                       {s.season}
                     </span>
                     <h3 className="font-display text-xl leading-tight tracking-tight mt-2">
@@ -317,7 +317,7 @@ export default function Area() {
         <div className="max-w-[1400px] mx-auto px-5 lg:px-10">
           <div className="bg-primary/[0.04] border border-primary/15 rounded-3xl p-8 lg:p-10 grid grid-cols-12 gap-6 items-center">
             <div className="col-span-12 md:col-span-8">
-              <span className="text-xs uppercase tracking-[0.2em] text-primary/80">
+              <span className="text-xs uppercase tracking-[0.2em] text-foreground">
                 Stay 5 minutes away
               </span>
               <h3 className="font-display text-2xl lg:text-3xl tracking-tight mt-2 text-balance">

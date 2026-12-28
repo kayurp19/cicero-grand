@@ -144,7 +144,7 @@ export default function CorporateMeetings() {
           <Reveal>
             <div className="rounded-3xl border border-border overflow-hidden bg-card">
               <p className="lg:hidden px-6 pt-4 pb-2 text-xs text-muted-foreground italic">Scroll table → to see all 9 setup styles</p>
-              <div className="overflow-x-auto">
+              <div role="region" aria-label="Meeting room capacity by layout" tabIndex={0} className="overflow-x-auto focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-foreground">
                 <table className="w-full text-sm min-w-[900px]">
                   <thead className="bg-muted/50">
                     <tr className="text-left">

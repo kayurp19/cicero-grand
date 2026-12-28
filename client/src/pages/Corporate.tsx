@@ -376,7 +376,7 @@ export default function Corporate() {
                           <ArrowUpRight className="w-5 h-5 text-muted-foreground group-hover:text-primary group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all shrink-0" />
                         </div>
                         <div className="mt-5 pt-5 border-t border-border flex items-center justify-between">
-                          <span className="text-xs uppercase tracking-[0.16em] text-primary font-medium">
+                          <span className="text-xs uppercase tracking-[0.16em] text-foreground font-medium">
                             View {e.short} rates
                           </span>
                           <span className="text-xs text-muted-foreground">
