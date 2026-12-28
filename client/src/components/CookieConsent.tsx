@@ -13,7 +13,7 @@ export function CookieConsent() {
   const privacySignal = hasPrivacySignal();
 
   useEffect(() => {
-    const timer = window.setTimeout(() => setVisible(!getConsent()), 600);
+    const timer = window.setTimeout(() => { if (!getConsent()) setVisible(true); }, 600);
     const open = () => {
       opener.current = document.activeElement as HTMLElement;
       setVisible(true);
