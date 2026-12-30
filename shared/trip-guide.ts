@@ -16,6 +16,7 @@ export const trips = [
   ] },
   { topic: 'Getting here and outdoors', links: [
     ['/cicero-ny-hotels', 'Cicero and Brewerton'],
+    ['/hotels-syracuse-ny', 'Hotels in Syracuse, NY'],
     ['/hotels-near-syracuse-airport', 'Syracuse airport'],
     ['/pet-friendly-hotels-syracuse', 'Travel with pets'],
     ['#oneida-lake', 'Oneida Lake fishing and boating'],
