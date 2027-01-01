@@ -57,6 +57,14 @@ test('tracking fails closed, initializes once after consent, preserves events an
   const eventCount = win.dataLayer.filter((x: any) => x.event).length;
   saveConsent('essential');
   assert.equal(reloads, 1);
+  assert.deepEqual(scripts[1], {
+    httpEquiv: 'Content-Security-Policy',
+    content: "connect-src 'self'; img-src 'self' data: blob:",
+  });
+  assert.deepEqual(win.dataLayer.at(-1)[2], {
+    analytics_storage: 'denied', ad_storage: 'denied',
+    ad_user_data: 'denied', ad_personalization: 'denied',
+  });
   assert.equal(JSON.parse(local.get(CONSENT_KEY)!).choice, 'essential');
   trackContactSubmit({ source: 'after-withdrawal' });
   trackBookNow({ source: 'after-withdrawal' });

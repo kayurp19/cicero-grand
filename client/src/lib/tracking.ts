@@ -49,6 +49,13 @@ function syncConsent(): void {
   } else {
     clearOptionalCookies();
     if (gtmLoaded || metaPixelLoaded) {
+      // Tags can flush queued events with the old grant during pagehide.
+      // Limit outbound transports in this retiring document only, before
+      // notifying vendors. A reload starts with the normal site policy.
+      const guard = document.createElement("meta");
+      guard.httpEquiv = "Content-Security-Policy";
+      guard.content = "connect-src 'self'; img-src 'self' data: blob:";
+      document.head.appendChild(guard);
       (window as any)[`ga-disable-${TRACKING.GA4_MEASUREMENT_ID}`] = true;
       googleConsent("update", false);
       window.fbq?.("consent", "revoke");
