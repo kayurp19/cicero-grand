@@ -116,6 +116,7 @@ export function Header() {
           mobileOpen ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'
         }`}
         data-testid="mobile-menu"
+        ref={(drawer) => { if (drawer) drawer.inert = !mobileOpen; }}
       >
         <div style={{ paddingTop: 'calc(72px + var(--banner-height, 0px))' }} className="px-6 pb-10 h-full overflow-y-auto flex flex-col">
           <nav className="flex flex-col">
